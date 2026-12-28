@@ -1,203 +1,135 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Benedicta Andoh-Mensah — RF &amp; Wireless Systems Engineer</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <div class="app-shell">
-    <!-- Hidden Radio Controllers for Pure-CSS Tab Switching -->
-    <input type="radio" name="tabs" id="tab-home" class="tab-radio" checked />
-    <input type="radio" name="tabs" id="tab-profile" class="tab-radio" />
-    <input type="radio" name="tabs" id="tab-research" class="tab-radio" />
-    <input type="radio" name="tabs" id="tab-cv" class="tab-radio" />
-    <input type="radio" name="tabs" id="tab-contact" class="tab-radio" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Top Navigation -->
-    <header class="topbar">
-      <div class="topbar-inner">
-        <label for="tab-home" class="brand">Benedicta Andoh-Mensah</label>
-        <nav class="tab-nav" aria-label="Primary sections">
-          <label for="tab-home" class="tab-btn nav-home">Home</label>
-          <label for="tab-profile" class="tab-btn nav-profile">Profile</label>
-          <label for="tab-research" class="tab-btn nav-research">Research &amp; Experience</label>
-          <label for="tab-cv" class="tab-btn nav-cv">CV</label>
-          <label for="tab-contact" class="tab-btn nav-contact">Contact</label>
+    <title>Benedicta Andoh-Mensah | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+
+        <a href="index.html" class="site-name">
+            Benedicta Andoh-Mensah
+        </a>
+
+        <nav aria-label="Main navigation">
+            <ul class="nav-links">
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="research.html">Research</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
         </nav>
-      </div>
+
     </header>
 
-    <!-- Main Single-View Viewport -->
-    <main class="viewport">
-      <!-- HOME TAB -->
-      <section class="panel panel-home">
-        <div class="hero-bg" aria-hidden="true"></div>
-        <div class="panel-inner hero-grid">
-          <div class="hero-main">
-            <span class="kicker">RF &amp; Wireless Systems Engineering</span>
-            <h1>Benedicta Andoh-Mensah</h1>
-            <p class="subtitle">
-              Designing, simulating, and validating RF hardware, planar antennas, and physical-layer wireless systems—from 3D electromagnetic modeling to over-the-air SDR testbeds.
+    <!-- Homepage -->
+    <main class="home">
+
+        <div class="home-content">
+
+            <p class="welcome">
+                Welcome to my portfolio
             </p>
-            <div class="cta-row">
-              <label for="tab-research" class="btn-primary">Explore Research &amp; Work</label>
-              <label for="tab-cv" class="btn-outline">View CV</label>
-            </div>
-          </div>
 
-          <aside class="meta-card">
-            <div class="meta-item">
-              <span class="meta-label">Focus Areas</span>
-              <span class="meta-value">Electromagnetics, RF Front-Ends, Sub-6 GHz SDR &amp; PHY Layer</span>
-            </div>
-            <div class="meta-item">
-              <span class="meta-label">Background</span>
-              <span class="meta-value">Telecom Radio Access Networks &amp; RF Hardware R&amp;D</span>
-            </div>
-            <div class="meta-item">
-              <span class="meta-label">Core Tools</span>
-              <span class="meta-value">HFSS, Keysight ADS, VNA, USRP B210, GNU Radio, MATLAB</span>
-            </div>
-            <div class="meta-item">
-              <span class="meta-label">Location</span>
-              <span class="meta-value">United States</span>
-            </div>
-          </aside>
+            <h1>
+                Benedicta<br>
+                Andoh-Mensah
+            </h1>
+
+            <div class="accent-line"></div>
+
+            <!-- Professional subtitle can be added here later -->
+
         </div>
-      </section>
 
-      <!-- PROFILE TAB -->
-      <section class="panel panel-profile">
-        <div class="panel-inner two-col">
-          <div>
-            <span class="kicker">01 &middot; Profile</span>
-            <h2>Bridging Electromagnetic Theory &amp; Hardware Reality</h2>
-            <p class="body-text">
-              I am an RF and Wireless Systems Engineer working across full-wave electromagnetic design, microwave circuits, and real-time software-defined radio (SDR) prototyping.
-            </p>
-            <p class="body-text">
-              My work spans commercial cellular telecommunications infrastructure and hands-on laboratory validation—translating link budgets and lumped-element circuit models into fabricated antennas, conducted VNA measurements, and live OFDM wireless links.
-            </p>
-            <div class="pill-group">
-              <span class="pill">Planar &amp; UWB Antennas</span>
-              <span class="pill">OFDM &amp; Beamforming</span>
-              <span class="pill">RF Test &amp; Measurement</span>
-              <span class="pill">5G NR / LTE RAN</span>
-              <span class="pill">Sensor Signal Processing</span>
-            </div>
-          </div>
-
-          <div class="stack-cards">
-            <div class="info-box">
-              <h3>RF &amp; EM Simulation</h3>
-              <p>ANSYS HFSS, Keysight ADS, equivalent circuit modeling, S-parameter optimization, and radiation pattern synthesis.</p>
-            </div>
-            <div class="info-box">
-              <h3>Bench &amp; OTA Validation</h3>
-              <p>Vector Network Analyzers (VNA), spectrum analyzers, signal generators, high-speed oscilloscopes, and interference mitigation.</p>
-            </div>
-            <div class="info-box">
-              <h3>Baseband &amp; Scientific Computing</h3>
-              <p>USRP B210, GNU Radio, MATLAB, Python, PyTorch, and automated RF measurement pipelines.</p>
-            </div>
-          </div>
+        <!-- Original wave illustration -->
+        <div class="wave-container">
+            <svg
+                id="wave-art"
+                viewBox="0 0 800 650"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true">
+            </svg>
         </div>
-      </section>
 
-      <!-- RESEARCH & EXPERIENCE TAB -->
-      <section class="panel panel-research">
-        <div class="panel-inner">
-          <span class="kicker">02 &middot; Research &amp; Experience</span>
-          <h2>Selected Projects, Publications &amp; Industry Impact</h2>
-          <div class="cards-grid">
-            <article class="work-card">
-              <span class="card-tag">Publication &middot; Heliyon (Elsevier)</span>
-              <h3>Dual Band-Notched UWB Planar Antenna</h3>
-              <p>
-                Modeled via equivalent circuits, fabricated on a compact 25 &times; 30 mm substrate (3–10.6 GHz), and verified via VNA with vertical feedline stubs rejecting WiMAX and WLAN bands.
-              </p>
-            </article>
+    </main>
 
-            <article class="work-card">
-              <span class="card-tag">SDR Testbed &middot; Sub-6 GHz</span>
-              <h3>5.5 GHz Real-Time OFDM Wireless Link</h3>
-              <p>
-                Built a live BPSK/QPSK OFDM transceiver on dual USRP B210 SDRs in GNU Radio, tracking real-time EVM and SNR alongside codebook-based beamforming adaptation.
-              </p>
-            </article>
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Benedicta Andoh-Mensah</p>
+    </footer>
 
-            <article class="work-card">
-              <span class="card-tag">Telecom Industry Experience</span>
-              <h3>Cellular Radio Access &amp; RF Optimization</h3>
-              <p>
-                Multi-year engineering experience across GSM, UMTS, LTE, and 5G NR networks—analyzing RF coverage, throughput degradation, interference, and multi-band hardware performance.
-              </p>
-            </article>
+    <!-- Generate decorative wave illustration -->
+    <script>
+        const svg = document.getElementById("wave-art");
+        const ns = "http://www.w3.org/2000/svg";
 
-            <article class="work-card">
-              <span class="card-tag">Signal Processing &amp; Security</span>
-              <h3>LiDAR BEV Detection &amp; Spoofing Resilience</h3>
-              <p>
-                Trained a PyTorch 2D CNN detector on 8-channel 512 &times; 512 Bird's-Eye View tensors and applied adversarial training to suppress gradient-injected false detections.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
+        const defs = document.createElementNS(ns, "defs");
 
-      <!-- CV TAB -->
-      <section class="panel panel-cv">
-        <div class="panel-inner two-col">
-          <div>
-            <span class="kicker">03 &middot; Curriculum Vitae</span>
-            <h2>Summary &amp; Credentials</h2>
-            <p class="body-text">
-              Download the full PDF resume for complete project specifications, measurement metrics, and engineering history.
-            </p>
-            <a href="Resume.pdf" target="_blank" class="btn-primary">Download Full CV (PDF)</a>
+        defs.innerHTML = `
+            <linearGradient id="waveGradient"
+                x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#D8C4AA"
+                    stop-opacity="0"/>
+                <stop offset="25%" stop-color="#D8C4AA"
+                    stop-opacity="0.65"/>
+                <stop offset="65%" stop-color="#B18D68"
+                    stop-opacity="0.9"/>
+                <stop offset="100%" stop-color="#A47D56"
+                    stop-opacity="0.65"/>
+            </linearGradient>
+        `;
 
-            <div class="cv-block">
-              <h4>Peer-Reviewed Publication</h4>
-              <p class="cv-title">Design and Circuit Analysis of a Single and Dual Band-Notched UWB Antenna Using Vertical Stubs Embedded in Feedline</p>
-              <p class="cv-sub">Heliyon (Elsevier) &bull; Dec 2021</p>
-            </div>
-          </div>
+        svg.appendChild(defs);
 
-          <div class="stack-cards">
-            <div class="info-box">
-              <h3>Engineering Focus</h3>
-              <p>RF Hardware Design &bull; Antenna Engineering &bull; Wireless Systems &amp; PHY Layer &bull; RF Test &amp; Validation</p>
-            </div>
-            <div class="info-box">
-              <h3>Certifications</h3>
-              <p><strong>Microsoft Certified:</strong> Azure Fundamentals (Oct 2024)</p>
-              <p><strong>Google:</strong> Troubleshooting and Debugging Techniques (Jun 2023)</p>
-            </div>
-            <div class="info-box">
-              <h3>Technical Stack</h3>
-              <p>HFSS &bull; Keysight ADS &bull; VNA &bull; Spectrum Analyzer &bull; USRP SDR &bull; GNU Radio &bull; MATLAB &bull; Python</p>
-            </div>
-          </div>
-        </div>
-      </section>
+        const numberOfLines = 44;
 
-      <!-- CONTACT TAB -->
-      <section class="panel panel-contact">
-        <div class="panel-inner contact-center">
-          <span class="kicker">04 &middot; Contact</span>
-          <h2>Let’s Connect</h2>
-          <p class="body-text">
-            Available for full-time opportunities in RF Hardware Design, Antenna Engineering, Wireless Systems, and Test &amp; Measurement.
-          </p>
-          <div class="contact-cards">
-            <a href="mailto:bandohmensah.official@gmail.com" class="contact-tile">
-              <span class="meta-label">Email</span>
-              <span class="meta-value">bandohmensah.official@gmail.com</span>
-            </a>
-            <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-tile">
-              <span class="meta-label">LinkedIn</span>
-              <span class="meta-value">in/benedictaandohmensahofficial</span>
-            </a>
-            <a href="https://github.com" target="_blank" rel="noopener" class="contact-tile">
+        for (let i = 0; i < numberOfLines; i++) {
+
+            const path = document.createElementNS(ns, "path");
+            let d = "";
+
+            for (let x = 0; x <= 800; x += 4) {
+
+                const t = x / 800;
+                const amplitude = 45 + i * 2.8;
+
+                const y =
+                    325
+                    + amplitude * Math.sin(
+                        2 * Math.PI * 1.35 * t + i * 0.045
+                    )
+                    + 48 * Math.sin(
+                        2 * Math.PI * 0.65 * t - i * 0.035
+                    )
+                    + (i - numberOfLines / 2) * 3.2;
+
+                d += `${x === 0 ? "M" : "L"} ${x} ${y} `;
+            }
+
+            path.setAttribute("d", d);
+            path.setAttribute("fill", "none");
+            path.setAttribute("stroke", "url(#waveGradient)");
+            path.setAttribute("stroke-width", "0.9");
+
+            svg.appendChild(path);
+        }
+    </script>
+
+</body>
+</html>
