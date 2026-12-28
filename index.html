@@ -3,202 +3,203 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Benedicta Andoh-Mensah | RF & Wireless Systems Engineer</title>
+  <title>Benedicta Andoh-Mensah — RF & Wireless Engineer</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="navbar">
-    <div class="container nav-content">
-      <a href="#" class="logo">Benedicta Andoh-Mensah</a>
-      <nav class="nav-links">
-        <a href="#about">About</a>
-        <a href="#skills">Lab &amp; Tools</a>
-        <a href="#projects">Projects</a>
-        <a href="#publications">Publications</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <!-- Hero Section -->
-    <section id="about" class="hero">
-      <div class="container">
-        <p class="eyebrow">RF &amp; Wireless Systems Engineer</p>
-        <h1>Electromagnetics, RF Hardware, and Physical-Layer Wireless Systems</h1>
-        <p class="lead">
-          I design, simulate, fabricate, and validate RF hardware and end-to-end wireless communication systems. 
-          With multi-year telecommunications industry experience across cellular radio access networks and hands-on 
-          RF lab validation, I bridge electromagnetic simulation with conducted and over-the-air (OTA) hardware measurement.
-        </p>
-        <div class="hero-actions">
-          <a href="Resume.pdf" target="_blank" class="btn btn-primary">Download Resume (PDF)</a>
-          <a href="https://linkedin.com" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn</a>
-          <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
-        </div>
+  <div class="app-shell">
+    <!-- Top Navigation -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <button class="brand" data-tab="home">Benedicta Andoh-Mensah</button>
+        <nav class="tab-nav" aria-label="Primary sections">
+          <button class="tab-btn active" data-tab="home">Home</button>
+          <button class="tab-btn" data-tab="profile">Profile</button>
+          <button class="tab-btn" data-tab="research">Research &amp; Experience</button>
+          <button class="tab-btn" data-tab="cv">CV</button>
+          <button class="tab-btn" data-tab="contact">Contact</button>
+        </nav>
       </div>
-    </section>
+    </header>
 
-    <!-- Lab & Technical Stack -->
-    <section id="skills" class="section section-alt">
-      <div class="container">
-        <h2>Core Engineering &amp; Lab Stack</h2>
-        <div class="grid-3">
-          <div class="card">
-            <h3>RF &amp; EM Simulation</h3>
-            <ul>
-              <li>ANSYS HFSS (3D Full-Wave EM &amp; Antenna Modeling)</li>
-              <li>Keysight ADS (Microwave Circuit &amp; Equivalent Circuit Design)</li>
-              <li>S-Parameter Analysis, Impedance Matching &amp; Radiation Patterns</li>
-              <li>Planar UWB &amp; Reconfigurable Antenna Fabrication</li>
-            </ul>
+    <!-- Main Single-View Viewport -->
+    <main class="viewport">
+      <!-- HOME TAB -->
+      <section id="home" class="panel active home-panel">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="panel-inner hero-grid">
+          <div class="hero-main">
+            <span class="kicker">RF &amp; Wireless Systems Engineering</span>
+            <h1>Benedicta Andoh-Mensah</h1>
+            <p class="subtitle">
+              Designing, simulating, and validating RF hardware, planar antennas, and physical-layer wireless systems—from 3D electromagnetic modeling to over-the-air SDR testbeds.
+            </p>
+            <div class="cta-row">
+              <button class="btn-primary" data-tab="research">Explore Research &amp; Work</button>
+              <button class="btn-outline" data-tab="cv">View CV</button>
+            </div>
           </div>
-          <div class="card">
-            <h3>Test &amp; Measurement</h3>
-            <ul>
-              <li>Vector Network Analyzers (VNA) &amp; Spectrum Analyzers</li>
-              <li>Signal Generators &amp; High-Speed Oscilloscopes</li>
-              <li>Conducted &amp; Over-the-Air (OTA) RF Characterization</li>
-              <li>RF Noise, Desensitization &amp; Interference Mitigation</li>
-            </ul>
+
+          <aside class="meta-card">
+            <div class="meta-item">
+              <span class="meta-label">Focus Areas</span>
+              <span class="meta-value">Electromagnetics, RF Front-Ends, Sub-6 GHz SDR &amp; PHY Layer</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Background</span>
+              <span class="meta-value">Telecom Radio Access Networks &amp; RF Hardware R&amp;D</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Core Tools</span>
+              <span class="meta-value">HFSS, Keysight ADS, VNA, USRP B210, GNU Radio, MATLAB</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Location</span>
+              <span class="meta-value">United States</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- PROFILE TAB -->
+      <section id="profile" class="panel">
+        <div class="panel-inner two-col">
+          <div>
+            <span class="kicker">01 &middot; Profile</span>
+            <h2>Bridging Electromagnetic Theory &amp; Hardware Reality</h2>
+            <p class="body-text">
+              I am an RF and Wireless Systems Engineer working across full-wave electromagnetic design, microwave circuits, and real-time software-defined radio (SDR) prototyping.
+            </p>
+            <p class="body-text">
+              My work spans commercial cellular telecommunications infrastructure and hands-on laboratory validation—translating link budgets and lumped-element circuit models into fabricated antennas, conducted VNA measurements, and live OFDM wireless links.
+            </p>
+            <div class="pill-group">
+              <span class="pill">Planar &amp; UWB Antennas</span>
+              <span class="pill">OFDM &amp; Beamforming</span>
+              <span class="pill">RF Test &amp; Measurement</span>
+              <span class="pill">5G NR / LTE RAN</span>
+              <span class="pill">Sensor Signal Processing</span>
+            </div>
           </div>
-          <div class="card">
-            <h3>Wireless Systems &amp; DSP</h3>
-            <ul>
-              <li>USRP B210 SDR, GNU Radio &amp; Real-Time Baseband Testing</li>
-              <li>5G NR, 4G LTE, UMTS &amp; GSM Cellular Systems</li>
-              <li>OFDM Link Validation, Beamforming &amp; Link Budgets</li>
-              <li>MATLAB, Python, PyTorch &amp; TensorFlow</li>
-            </ul>
+
+          <div class="stack-cards">
+            <div class="info-box">
+              <h3>RF &amp; EM Simulation</h3>
+              <p>ANSYS HFSS, Keysight ADS, equivalent circuit modeling, S-parameter optimization, and radiation pattern synthesis.</p>
+            </div>
+            <div class="info-box">
+              <h3>Bench &amp; OTA Validation</h3>
+              <p>Vector Network Analyzers (VNA), spectrum analyzers, signal generators, high-speed oscilloscopes, and interference mitigation.</p>
+            </div>
+            <div class="info-box">
+              <h3>Baseband &amp; Scientific Computing</h3>
+              <p>USRP B210, GNU Radio, MATLAB, Python, PyTorch, and automated RF measurement pipelines.</p>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Featured Projects -->
-    <section id="projects" class="section">
-      <div class="container">
-        <h2>Featured Hardware &amp; Systems Projects</h2>
-        <p class="section-subtitle">Selected case studies spanning RF hardware design, real-time SDR prototyping, and physical-layer validation.</p>
+      <!-- RESEARCH & EXPERIENCE TAB -->
+      <section id="research" class="panel">
+        <div class="panel-inner">
+          <span class="kicker">02 &middot; Research &amp; Experience</span>
+          <h2>Selected Projects, Publications &amp; Industry Impact</h2>
+          <div class="cards-grid">
+            <article class="work-card">
+              <span class="card-tag">Publication &middot; Heliyon (Elsevier)</span>
+              <h3>Dual Band-Notched UWB Planar Antenna</h3>
+              <p>
+                Modeled via equivalent circuits, fabricated on a compact 25 &times; 30 mm substrate (3–10.6 GHz), and verified via VNA with vertical feedline stubs rejecting WiMAX and WLAN bands.
+              </p>
+            </article>
 
-        <div class="project-list">
-          <!-- Project 1 -->
-          <article class="project-card">
-            <div class="project-header">
-              <span class="tag">Sub-6 GHz SDR &amp; PHY Layer</span>
-              <h3>5.5 GHz Real-Time OFDM Wireless Testbed &amp; Beamforming</h3>
-            </div>
-            <p class="project-summary">
-              Developed and validated a real-time Sub-6 GHz OFDM wireless communication link using USRP B210 SDR hardware and GNU Radio for live data streaming and physical-layer performance characterization.
-            </p>
-            <div class="project-grid">
-              <div>
-                <h4>System Specs &amp; Architecture</h4>
-                <ul>
-                  <li><strong>Carrier / Bandwidth:</strong> 5.5 GHz center frequency, 1.024 MS/s sampling rate</li>
-                  <li><strong>Waveform:</strong> OFDM (BPSK header, QPSK payload, 376-byte packets)</li>
-                  <li><strong>Hardware:</strong> Dual USRP B210 transceivers &amp; programmable RF front-end</li>
-                </ul>
-              </div>
-              <div>
-                <h4>Validation &amp; Results</h4>
-                <ul>
-                  <li>Verified end-to-end RF streaming integrity using real-time EVM and SNR tracking</li>
-                  <li>Implemented codebook and heuristic optimization for dynamic link adaptation</li>
-                  <li><strong>[Placeholder: Add link to GitHub repo or measurement plot image]</strong></li>
-                </ul>
-              </div>
-            </div>
-          </article>
+            <article class="work-card">
+              <span class="card-tag">SDR Testbed &middot; Sub-6 GHz</span>
+              <h3>5.5 GHz Real-Time OFDM Wireless Link</h3>
+              <p>
+                Built a live BPSK/QPSK OFDM transceiver on dual USRP B210 SDRs in GNU Radio, tracking real-time EVM and SNR alongside codebook-based beamforming adaptation.
+              </p>
+            </article>
 
-          <!-- Project 2 -->
-          <article class="project-card">
-            <div class="project-header">
-              <span class="tag">RF &amp; Microwave Hardware</span>
-              <h3>Compact Dual Band-Notched UWB Planar Antenna (3–10.6 GHz)</h3>
-            </div>
-            <p class="project-summary">
-              Designed, modeled via equivalent circuit analysis, fabricated, and measured a miniaturized 25 &times; 30 mm ultra-wideband (UWB) antenna with integrated vertical feedline stubs to reject WLAN and WiMAX interference.
-            </p>
-            <div class="project-grid">
-              <div>
-                <h4>Design &amp; Simulation</h4>
-                <ul>
-                  <li><strong>Operating Band:</strong> 3.0 GHz – 10.6 GHz (VSWR &lt; 2)</li>
-                  <li><strong>Rejection Bands:</strong> 3.3–3.6 GHz (WiMAX) and 5.15–6.0 GHz (WLAN)</li>
-                  <li><strong>Tools:</strong> Full-wave 3D EM simulation &amp; lumped-element circuit modeling</li>
-                </ul>
-              </div>
-              <div>
-                <h4>Fabrication &amp; VNA Measurement</h4>
-                <ul>
-                  <li>Fabricated physical prototype and characterized return loss (S<sub>11</sub>) on a VNA</li>
-                  <li>Achieved strong correlation between equivalent-circuit predictions and measured S<sub>11</sub></li>
-                  <li><strong>[Placeholder: Add HFSS vs. VNA S11 comparison image]</strong></li>
-                </ul>
-              </div>
-            </div>
-          </article>
+            <article class="work-card">
+              <span class="card-tag">Telecom Industry Experience</span>
+              <h3>Cellular Radio Access &amp; RF Optimization</h3>
+              <p>
+                Multi-year engineering experience across GSM, UMTS, LTE, and 5G NR networks—analyzing RF coverage, throughput degradation, interference, and multi-band hardware performance.
+              </p>
+            </article>
 
-          <!-- Project 3 -->
-          <article class="project-card">
-            <div class="project-header">
-              <span class="tag">RF &amp; Sensor Signal Processing</span>
-              <h3>LiDAR BEV Object Detection &amp; Sensor Spoofing Resilience</h3>
-            </div>
-            <p class="project-summary">
-              Built a deep-learning perception pipeline on 8-channel 512 &times; 512 Bird's-Eye View (BEV) LiDAR tensors and evaluated physical sensor-spoofing vulnerabilities under adversarial point injection.
-            </p>
-            <div class="project-grid">
-              <div>
-                <h4>Methodology</h4>
-                <ul>
-                  <li><strong>Framework:</strong> PyTorch 2D CNN detector trained on 3D bounding-box labels</li>
-                  <li><strong>Threat Modeling:</strong> Simulated random vs. gradient-based point injection attacks</li>
-                </ul>
-              </div>
-              <div>
-                <h4>Key Outcomes</h4>
-                <ul>
-                  <li>Applied adversarial training to suppress false-positive spoofed detections</li>
-                  <li>Preserved baseline clean-environment detection accuracy across test scenarios</li>
-                  <li><strong>[Placeholder: Add link to GitHub repo or detection comparison chart]</strong></li>
-                </ul>
-              </div>
-            </div>
-          </article>
+            <article class="work-card">
+              <span class="card-tag">Signal Processing &amp; Security</span>
+              <h3>LiDAR BEV Detection &amp; Spoofing Resilience</h3>
+              <p>
+                Trained a PyTorch 2D CNN detector on 8-channel 512 &times; 512 Bird's-Eye View tensors and applied adversarial training to suppress gradient-injected false detections.
+              </p>
+            </article>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Publications & Credentials -->
-    <section id="publications" class="section section-alt">
-      <div class="container">
-        <h2>Publications &amp; Certifications</h2>
-        <div class="pub-item">
-          <h3>Design and Circuit Analysis of a Single and Dual Band-Notched UWB Antenna Using Vertical Stubs Embedded in Feedline</h3>
-          <p class="pub-meta"><strong>Heliyon (Elsevier)</strong> &bull; Published December 2021</p>
-          <p>
-            Equivalent circuit modeling, full-wave simulation, fabrication, and VNA measurement of compact 25 &times; 30 mm planar UWB antennas with feedline-embedded interference rejection stubs.
+      <!-- CV TAB -->
+      <section id="cv" class="panel">
+        <div class="panel-inner two-col">
+          <div>
+            <span class="kicker">03 &middot; Curriculum Vitae</span>
+            <h2>Summary &amp; Credentials</h2>
+            <p class="body-text">
+              Download the full PDF resume for complete project specifications, measurement metrics, and engineering history.
+            </p>
+            <a href="Resume.pdf" target="_blank" class="btn-primary">Download Full CV (PDF)</a>
+
+            <div class="cv-block">
+              <h4>Peer-Reviewed Publication</h4>
+              <p class="cv-title">Design and Circuit Analysis of a Single and Dual Band-Notched UWB Antenna Using Vertical Stubs Embedded in Feedline</p>
+              <p class="cv-sub">Heliyon (Elsevier) &bull; Dec 2021</p>
+            </div>
+          </div>
+
+          <div class="stack-cards">
+            <div class="info-box">
+              <h3>Engineering Focus</h3>
+              <p>RF Hardware Design &bull; Antenna Engineering &bull; Wireless Systems &amp; PHY Layer &bull; RF Test &amp; Validation</p>
+            </div>
+            <div class="info-box">
+              <h3>Certifications</h3>
+              <p><strong>Microsoft Certified:</strong> Azure Fundamentals (Oct 2024)</p>
+              <p><strong>Google:</strong> Troubleshooting and Debugging Techniques (Jun 2023)</p>
+            </div>
+            <div class="info-box">
+              <h3>Technical Stack</h3>
+              <p>HFSS &bull; Keysight ADS &bull; VNA &bull; Spectrum Analyzer &bull; USRP SDR &bull; GNU Radio &bull; MATLAB &bull; Python</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT TAB -->
+      <section id="contact" class="panel">
+        <div class="panel-inner contact-center">
+          <span class="kicker">04 &middot; Contact</span>
+          <h2>Let’s Connect</h2>
+          <p class="body-text">
+            Available for full-time opportunities in RF Hardware Design, Antenna Engineering, Wireless Systems, and Test &amp; Measurement.
           </p>
-        </div>
-        <div class="cert-grid">
-          <div class="cert-badge">
-            <strong>Microsoft Certified: Azure Fundamentals</strong>
-            <span>Issued Oct 2024 &bull; Credential ID: 97575D-8BCESA</span>
+          <div class="contact-cards">
+            <a href="mailto:bandohmensah.official@gmail.com" class="contact-tile">
+              <span class="meta-label">Email</span>
+              <span class="meta-value">bandohmensah.official@gmail.com</span>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-tile">
+              <span class="meta-label">LinkedIn</span>
+              <span class="meta-value">in/benedictaandohmensahofficial</span>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener" class="contact-tile">
+              <span class="meta-label">GitHub</span>
+              <span class="meta-value">https://github.com</span>
+            </a>
           </div>
-          <div class="cert-badge">
-            <strong>Google: Troubleshooting and Debugging Techniques</strong>
-            <span>Issued Jun 2023 &bull; Credential ID: 3JL58WECY87Z</span>
-          </div>
         </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="section">
-      <div class="container contact-box">
-        <h2>Get in Touch</h2>
-        <p>Open to full-time roles in RF Hardware Design, Antenna Engineering, Wireless Systems, DSP, and Test &amp; Measurement.</p>
-        <div class="hero-actions">
-          <a href="mailto:bandohmensah.official@gmail.com" class="btn btn-primary">bandohmensah.official@gmail.com</a>
+      </section>
