@@ -3,24 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Benedicta Andoh-Mensah — RF & Wireless Engineer</title>
-  <link rel="preconnect" href="https://googleapis.com" />
-  <link rel="preconnect" href="https://gstatic.com" crossorigin />
-  <link href="https://googleapis.com" rel="stylesheet" />
+  <title>Benedicta Andoh-Mensah — RF &amp; Wireless Systems Engineer</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="app-shell">
+    <!-- Hidden Radio Controllers for Pure-CSS Tab Switching -->
+    <input type="radio" name="tabs" id="tab-home" class="tab-radio" checked />
+    <input type="radio" name="tabs" id="tab-profile" class="tab-radio" />
+    <input type="radio" name="tabs" id="tab-research" class="tab-radio" />
+    <input type="radio" name="tabs" id="tab-cv" class="tab-radio" />
+    <input type="radio" name="tabs" id="tab-contact" class="tab-radio" />
+
     <!-- Top Navigation -->
     <header class="topbar">
       <div class="topbar-inner">
-        <button class="brand" data-tab="home">Benedicta Andoh-Mensah</button>
+        <label for="tab-home" class="brand">Benedicta Andoh-Mensah</label>
         <nav class="tab-nav" aria-label="Primary sections">
-          <button class="tab-btn active" data-tab="home">Home</button>
-          <button class="tab-btn" data-tab="profile">Profile</button>
-          <button class="tab-btn" data-tab="research">Research &amp; Experience</button>
-          <button class="tab-btn" data-tab="cv">CV</button>
-          <button class="tab-btn" data-tab="contact">Contact</button>
+          <label for="tab-home" class="tab-btn nav-home">Home</label>
+          <label for="tab-profile" class="tab-btn nav-profile">Profile</label>
+          <label for="tab-research" class="tab-btn nav-research">Research &amp; Experience</label>
+          <label for="tab-cv" class="tab-btn nav-cv">CV</label>
+          <label for="tab-contact" class="tab-btn nav-contact">Contact</label>
         </nav>
       </div>
     </header>
@@ -28,7 +32,7 @@
     <!-- Main Single-View Viewport -->
     <main class="viewport">
       <!-- HOME TAB -->
-      <section id="home" class="panel active home-panel">
+      <section class="panel panel-home">
         <div class="hero-bg" aria-hidden="true"></div>
         <div class="panel-inner hero-grid">
           <div class="hero-main">
@@ -38,8 +42,8 @@
               Designing, simulating, and validating RF hardware, planar antennas, and physical-layer wireless systems—from 3D electromagnetic modeling to over-the-air SDR testbeds.
             </p>
             <div class="cta-row">
-              <button class="btn-primary" data-tab="research">Explore Research &amp; Work</button>
-              <button class="btn-outline" data-tab="cv">View CV</button>
+              <label for="tab-research" class="btn-primary">Explore Research &amp; Work</label>
+              <label for="tab-cv" class="btn-outline">View CV</label>
             </div>
           </div>
 
@@ -65,7 +69,7 @@
       </section>
 
       <!-- PROFILE TAB -->
-      <section id="profile" class="panel">
+      <section class="panel panel-profile">
         <div class="panel-inner two-col">
           <div>
             <span class="kicker">01 &middot; Profile</span>
@@ -103,7 +107,7 @@
       </section>
 
       <!-- RESEARCH & EXPERIENCE TAB -->
-      <section id="research" class="panel">
+      <section class="panel panel-research">
         <div class="panel-inner">
           <span class="kicker">02 &middot; Research &amp; Experience</span>
           <h2>Selected Projects, Publications &amp; Industry Impact</h2>
@@ -144,7 +148,7 @@
       </section>
 
       <!-- CV TAB -->
-      <section id="cv" class="panel">
+      <section class="panel panel-cv">
         <div class="panel-inner two-col">
           <div>
             <span class="kicker">03 &middot; Curriculum Vitae</span>
@@ -180,7 +184,7 @@
       </section>
 
       <!-- CONTACT TAB -->
-      <section id="contact" class="panel">
+      <section class="panel panel-contact">
         <div class="panel-inner contact-center">
           <span class="kicker">04 &middot; Contact</span>
           <h2>Let’s Connect</h2>
@@ -197,9 +201,3 @@
               <span class="meta-value">in/benedictaandohmensahofficial</span>
             </a>
             <a href="https://github.com" target="_blank" rel="noopener" class="contact-tile">
-              <span class="meta-label">GitHub</span>
-              <span class="meta-value">https://github.com</span>
-            </a>
-          </div>
-        </div>
-      </section>
