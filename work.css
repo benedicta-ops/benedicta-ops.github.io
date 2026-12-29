@@ -280,10 +280,10 @@ button:focus-visible {
 .tools { margin-top: 24px; padding-top: 8px; }
 .tools h2 { margin-bottom: 6px; }
 @media (min-width: 751px) {
-    .project.project--reverse {
-        grid-template-columns: minmax(0, 1fr) minmax(0, 42%);
-        grid-template-areas: "copy gallery";
-    }
+    .project { align-items: center; }
+    /* Offset the 29px controls and their 6px gap so the text
+       centers against the image frame rather than the entire carousel. */
+    .project-copy { margin-bottom: 35px; }
 }
 @media (max-width: 750px) {
     .project { display: block; padding-top: 0; }
