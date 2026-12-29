@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="work.css?v=5">
+  <link rel="stylesheet" href="work.css?v=6">
   <script src="work.js" defer></script>
 </head>
 <body>
@@ -47,7 +47,16 @@
           </figure>
           <figure class="slide" hidden>
             <a class="image-frame" href="assets/images/ris-unit-cell.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Electromagnetic design of a multilayer RIS unit cell">
-              <img src="assets/images/ris-unit-cell.webp" alt="Electromagnetic design of a multilayer RIS unit cell" loading="lazy" decoding="async">
+              <svg class="unit-cell-preview" viewBox="0 0 565 251" role="img" aria-label="Electromagnetic design of a multilayer RIS unit cell" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <clipPath id="unit-cell-crop"><rect width="565" height="251"/></clipPath>
+                  <filter id="unit-cell-background" color-interpolation-filters="sRGB">
+                    <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -10 -10 -10 0 30" result="foreground"/>
+                    <feComposite in="SourceGraphic" in2="foreground" operator="in"/>
+                  </filter>
+                </defs>
+                <g clip-path="url(#unit-cell-crop)"><image href="assets/images/ris-unit-cell.webp" width="624" height="388" filter="url(#unit-cell-background)"/></g>
+              </svg>
             </a>
             <figcaption>Electromagnetic design of a multilayer RIS unit cell</figcaption>
           </figure>
