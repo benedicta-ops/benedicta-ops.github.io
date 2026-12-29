@@ -291,15 +291,7 @@ button:focus-visible {
     .project-grid { gap: 24px; }
 }
 
-/* Keep RIS carousel controls directly below the visible artwork,
-   including the shorter, wide technical figures. Frame size stays fixed. */
-.project[aria-labelledby="ris-title"] .carousel { container-type: inline-size; }
-.project[aria-labelledby="ris-title"] .carousel:has(.slide:not([hidden]) img[src$="ris-link.webp"]) .carousel-controls {
-    transform: translateY(-11.69cqw);
-}
-.project[aria-labelledby="ris-title"] .carousel:has(.slide:not([hidden]) img[src$="ris-corridor.webp"]) .carousel-controls {
-    transform: translateY(-18.83cqw);
-}
-.project[aria-labelledby="ris-title"] .carousel:has(.slide:not([hidden]) .unit-cell-preview) .carousel-controls {
-    transform: translateY(-15.29cqw);
-}
+
+/* All galleries: use the same 4:3 frame, with tightly cropped previews. */
+.image-frame .cropped-preview { display: block; width: 100%; height: 100%; }
+.carousel-controls { position: relative; z-index: 1; transform: translateY(calc(-1 * var(--controls-offset, 0px))); }
