@@ -11,7 +11,7 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { min-height: 100vh; display: flex; flex-direction: column; background: var(--background); color: var(--text); font-family: var(--body-font); -webkit-font-smoothing: antialiased; }
 a { color: inherit; text-decoration: none; }
-.site-header { display: flex; justify-content: center; align-items: center; padding: 28px 5.5%; border-bottom: 1px solid var(--sand); background: var(--background); }
+.site-header { display: flex; justify-content: center; align-items: center; padding: 28px 5.5%; border-bottom: 0; background: var(--background); }
 .nav-links { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 32px; list-style: none; }
 .nav-links a { position: relative; display: inline-block; font-size: 15px; font-weight: 400; padding: 8px 0; color: var(--taupe); }
 .nav-links a:hover, .nav-links a.active { color: var(--text); }
@@ -20,7 +20,7 @@ a { color: inherit; text-decoration: none; }
 h1, h2 { font-family: var(--heading-font); font-weight: 600; }
 h1 { font-size: clamp(42px, 4.5vw, 64px); line-height: 1.05; text-align: center; margin-bottom: 42px; }
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 58px 54px; align-items: start; }
-.project { min-width: 0; border-top: 1px solid var(--sand); padding-top: 16px; }
+.project { min-width: 0; border-top: 0; padding-top: 16px; }
 .carousel { min-width: 0; position: relative; margin-bottom: 17px; }
 .slide[hidden] { display: none !important; }
 .image-frame { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 16/10; background: transparent; overflow: hidden; cursor: zoom-in; border: 1px solid #e5ded3; }
@@ -34,7 +34,7 @@ h1 { font-size: clamp(42px, 4.5vw, 64px); line-height: 1.05; text-align: center;
 .project-subtitle { font-size: 14px; color: #786548; font-weight: 500; margin-bottom: 16px; line-height: 1.45; }
 .description { font-size: 15px; line-height: 1.72; margin-bottom: 12px; color: #514c45; }
 .description:last-child { margin-bottom: 0; }
-.tools { margin-top: 58px; border-top: 1px solid var(--sand); padding-top: 29px; text-align: center; }
+.tools { margin-top: 58px; border-top: 0; padding-top: 29px; text-align: center; }
 .tools h2 { font-size: 28px; margin-bottom: 12px; }
 .tools p { color: #655d54; font-size: 14px; line-height: 1.8; }
 .site-footer { padding: 20px; text-align: center; background: var(--cream); color: var(--taupe); font-size: 12px; }
@@ -85,7 +85,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid #886440; outline-offs
     column-gap: 48px;
     align-items: start;
     padding-top: 30px;
-    border-top: 1px solid var(--sand);
+    border-top: 0;
 }
 
 /* Project images — left */
@@ -251,3 +251,6 @@ button:focus-visible {
     object-fit: cover;
     object-position: center;
 }
+
+/* Display the unit-cell geometry without the HFSS canvas margins. */
+.image-frame .unit-cell-preview { display: block; width: 100%; height: 100%; }
