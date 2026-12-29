@@ -271,7 +271,7 @@ button:focus-visible {
 .project h2 { margin-bottom: 4px; }
 .project-subtitle { margin-bottom: 8px; }
 .project .description {
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1.5;
     margin-bottom: 7px;
 }
@@ -289,4 +289,17 @@ button:focus-visible {
     .project { display: block; padding-top: 0; }
     .project .carousel { margin-bottom: 12px; }
     .project-grid { gap: 24px; }
+}
+
+/* Keep RIS carousel controls directly below the visible artwork,
+   including the shorter, wide technical figures. Frame size stays fixed. */
+.project[aria-labelledby="ris-title"] .carousel { container-type: inline-size; }
+.project[aria-labelledby="ris-title"] .carousel:has(.slide:not([hidden]) img[src$="ris-link.webp"]) .carousel-controls {
+    transform: translateY(-11.69cqw);
+}
+.project[aria-labelledby="ris-title"] .carousel:has(.slide:not([hidden]) img[src$="ris-corridor.webp"]) .carousel-controls {
+    transform: translateY(-18.83cqw);
+}
+.project[aria-labelledby="ris-title"] .carousel:has(.slide:not([hidden]) .unit-cell-preview) .carousel-controls {
+    transform: translateY(-15.29cqw);
 }
