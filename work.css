@@ -196,3 +196,48 @@ a:focus-visible, button:focus-visible { outline: 2px solid #886440; outline-offs
         font-size: 15px;
     }
 }
+
+
+/* Work page — warm charcoal theme */
+:root {
+    color-scheme: dark;
+    --background: #252421;
+    --cream: #201F1C;
+    --sand: #494641;
+    --taupe: #C8BEB0;
+    --accent: #C8A683;
+    --text: #F4EFE6;
+}
+
+.work h1 {
+    text-align: center;
+}
+
+.project .description {
+    color: #DED8CF;
+}
+
+.project-subtitle {
+    color: var(--taupe);
+}
+
+.image-frame {
+    background: #FFFFFF;
+}
+
+.slide figcaption,
+.image-count,
+.carousel-controls button,
+.tools p {
+    color: var(--taupe);
+}
+
+.carousel-controls button:hover {
+    background: #393631;
+    color: var(--text);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline-color: var(--accent);
+}
