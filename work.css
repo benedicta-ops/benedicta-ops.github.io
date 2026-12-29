@@ -241,3 +241,7 @@ a:focus-visible,
 button:focus-visible {
     outline-color: var(--accent);
 }
+
+/* Keep image labels in the markup, but omit visible captions. */
+.slide figcaption { display: none; }
+.carousel-controls { margin-top: 12px; }
