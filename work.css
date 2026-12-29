@@ -51,3 +51,148 @@ a:focus-visible, button:focus-visible { outline: 2px solid #886440; outline-offs
   .tools { margin-top: 40px; }
   .site-footer { font-size: 11px; padding: 16px; }
 }
+
+/* REVISED WORK PAGE */
+
+.work {
+    width: 88%;
+    max-width: 1150px;
+    padding: 45px 0 50px;
+}
+
+/* Page heading */
+
+.work h1 {
+    font-family: var(--heading-font);
+    font-size: 48px;
+    font-weight: 500;
+    text-align: left;
+    margin-bottom: 40px;
+}
+
+/* Horizontal project arrangement */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 42px;
+}
+
+.project {
+    display: grid;
+    grid-template-columns: minmax(0, 42%) minmax(0, 1fr);
+    grid-template-rows: auto auto auto 1fr;
+    column-gap: 48px;
+    align-items: start;
+    padding-top: 30px;
+    border-top: 1px solid var(--sand);
+}
+
+/* Project images — left */
+
+.project .carousel {
+    grid-column: 1;
+    grid-row: 1 / 5;
+    margin: 0;
+}
+
+.image-frame {
+    aspect-ratio: 4 / 3;
+    background: #FFFFFF;
+    border: none;
+}
+
+.image-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Image caption and navigation */
+
+.slide figcaption {
+    display: block;
+    min-height: 40px;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 12px;
+}
+
+.carousel-controls {
+    position: static;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* Project descriptions — right */
+
+.project h2,
+.project-subtitle,
+.project .description {
+    grid-column: 2;
+}
+
+.project h2 {
+    font-family: var(--heading-font);
+    font-size: 34px;
+    font-weight: 500;
+    line-height: 1.15;
+    margin-bottom: 8px;
+}
+
+.project-subtitle {
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--taupe);
+    margin-bottom: 18px;
+}
+
+.project .description {
+    font-family: var(--body-font);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
+    margin-bottom: 14px;
+}
+
+/* Tools and Technologies */
+
+.tools h2 {
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.tools p {
+    font-size: 14px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 750px) {
+
+    .work {
+        width: 90%;
+        padding-top: 30px;
+    }
+
+    .work h1 {
+        font-size: 38px;
+    }
+
+    .project {
+        display: block;
+        padding-top: 24px;
+    }
+
+    .project .carousel {
+        margin-bottom: 22px;
+    }
+
+    .project h2 {
+        font-size: 30px;
+    }
+
+    .project .description {
+        font-size: 15px;
+    }
+}
