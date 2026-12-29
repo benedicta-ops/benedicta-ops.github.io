@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810">
+<title>CNN architecture implemented in PyTorch</title>
+<desc>Eight-channel input, three convolution, ReLU and pooling stages, flattening, two fully connected layers, sigmoid and reshaping into a 64 by 64 objectness grid. Schematic output, not measured data.</desc>
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#9b8063"/></marker>
+  <pattern id="grid" width="13" height="13" patternUnits="userSpaceOnUse"><path d="M13 0H0V13" fill="none" stroke="#c6b9a6" stroke-width="1"/></pattern>
+  <style>
+    text{font-family:Arial,sans-serif;fill:#34332f;text-anchor:middle}.heading{font-size:29px;font-weight:700}.sub{font-size:21px}.dim{font-size:23px;font-weight:700}.small{font-size:19px;fill:#625b51}.arrow{fill:none;stroke:#9b8063;stroke-width:3;marker-end:url(#arrow)}
+  </style>
+</defs>
+<rect width="1440" height="810" fill="#faf8f3"/>
+<text x="720" y="55" font-size="34" font-weight="700">CNN for BEV object detection</text>
+<text x="720" y="96" font-size="19" fill="#756b5f">Feature extraction · Dense prediction</text>
+<g fill="#cbb99f" stroke="#927c61" stroke-width="2">
+<path d="M68 157l26-17h154v154l-26 17H68z"/><path d="M78 167l26-17h154v154l-26 17H78z"/><path d="M88 177l26-17h154v154l-26 17H88z"/><path d="M98 187l26-17h154v154l-26 17H98z" fill="#e3d8c7"/>
+</g>
+<text x="180" y="377" class="heading">BEV input</text><text x="180" y="414" class="dim">8 × 512 × 512</text>
+<path class="arrow" d="M290 250H335"/>
+<g fill="#b5c8c1" stroke="#6f8b80" stroke-width="2">
+<path d="M352 190l23-16h117v117l-23 16H352z"/><path d="M367 198l23-16h117v117l-23 16H367z"/><path d="M382 206l23-16h117v117l-23 16H382z" fill="#dce7e1"/>
+</g>
+<text x="438" y="377" class="heading">Conv 1</text><text x="438" y="414" class="dim">16 × 256 × 256</text><text x="438" y="447" class="small">3 × 3 · ReLU · Pool 2 × 2</text>
+<path class="arrow" d="M535 250H610"/>
+<g fill="#b5c8c1" stroke="#6f8b80" stroke-width="2">
+<path d="M635 209l20-14h86v86l-20 14H635z"/><path d="M650 218l20-14h86v86l-20 14H650z"/><path d="M665 227l20-14h86v86l-20 14H665z" fill="#dce7e1"/>
+</g>
+<text x="710" y="377" class="heading">Conv 2</text><text x="710" y="414" class="dim">32 × 128 × 128</text><text x="710" y="447" class="small">3 × 3 · ReLU · Pool 2 × 2</text>
+<path class="arrow" d="M790 250H855"/>
+<g fill="#b5c8c1" stroke="#6f8b80" stroke-width="2">
+<path d="M882 221l17-12h61v61l-17 12H882z"/><path d="M897 230l17-12h61v61l-17 12H897z"/><path d="M912 239l17-12h61v61l-17 12H912z" fill="#dce7e1"/>
+</g>
+<text x="940" y="377" class="heading">Conv 3</text><text x="940" y="414" class="dim">64 × 64 × 64</text><text x="940" y="447" class="small">3 × 3 · ReLU · Pool 2 × 2</text>
+<path class="arrow" d="M1006 250H1112"/>
+<rect x="1128" y="192" width="230" height="111" rx="8" fill="#eee0cd" stroke="#b39979" stroke-width="2"/>
+<text x="1243" y="236" class="heading">Flatten</text><text x="1243" y="275" class="dim">262,144</text>
+<path class="arrow" d="M1243 304V492H315V535"/>
+<rect x="170" y="550" width="290" height="120" rx="8" fill="#e7dfed" stroke="#b3a0bd" stroke-width="2"/>
+<text x="315" y="596" class="heading">FC1 + ReLU</text><text x="315" y="637" class="dim">262,144 → 256</text>
+<path class="arrow" d="M460 610H540"/>
+<rect x="555" y="550" width="290" height="120" rx="8" fill="#e7dfed" stroke="#b3a0bd" stroke-width="2"/>
+<text x="700" y="596" class="heading">FC2 + Sigmoid</text><text x="700" y="637" class="dim">256 → 4,096</text>
+<path class="arrow" d="M845 610H920"/>
+<rect x="940" y="527" width="182" height="156" rx="5" fill="#f0e8dc" stroke="#b6a38c" stroke-width="2"/>
+<rect x="952" y="539" width="156" height="130" fill="url(#grid)"/>
+<text x="1249" y="573" class="heading">Objectness</text><text x="1249" y="610" class="dim">1 × 64 × 64</text><text x="1249" y="644" class="small">Probability grid</text>
+<text x="720" y="765" class="small">Architecture schematic · Objectness grid is not a measured prediction</text>
+</svg>
