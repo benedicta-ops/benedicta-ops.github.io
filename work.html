@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="work.css?v=7">
+  <link rel="stylesheet" href="work.css?v=8">
   <script src="work.js" defer></script>
 </head>
 <body>
@@ -23,7 +23,7 @@
     </nav>
   </header>
   <main class="work">
-    <h1>What I’ve designed, built and tested</h1>
+    <h1>Selected Work</h1>
     <div class="project-grid">
       <article class="project" aria-labelledby="ris-title">
         <div class="carousel" role="group" aria-label="Reconfigurable Intelligent Surfaces images">
@@ -66,12 +66,14 @@
             <button type="button" class="next" aria-label="Next image in Reconfigurable Intelligent Surfaces">›</button>
           </div>
         </div>
-        <h2 id="ris-title">Reconfigurable Intelligent Surfaces</h2>
-        <p class="project-subtitle">Programmable reflecting arrays for 6G and beyond</p>
-        <p class="description">Future wireless systems will require greater control over electromagnetic wave propagation to overcome coverage limitations and support users in dynamic environments. Reconfigurable Intelligent Surfaces (RIS) enable programmable control of reflected electromagnetic waves, using adaptive beamforming to redirect signals toward users as their positions and channel conditions change.</p>
-        <p class="description">This project involved the electromagnetic design of RIS unit cells and the development of feedback-driven adaptive beamforming techniques, enabling intelligent beam steering without prior knowledge of the receiver&#x27;s position. The beamforming techniques were experimentally validated on a 140-element wideband RIS prototype operating from 4.95 to 6.1 GHz, achieving up to 15 dB improvement in received signal power.</p>
+        <div class="project-copy">
+          <h2 id="ris-title">Reconfigurable Intelligent Surfaces</h2>
+          <p class="project-subtitle">Programmable reflecting arrays for 6G and beyond</p>
+          <p class="description">Future wireless systems will require greater control over electromagnetic wave propagation to overcome coverage limitations and support users in dynamic environments. Reconfigurable Intelligent Surfaces (RIS) enable programmable control of reflected electromagnetic waves, using adaptive beamforming to redirect signals toward users as their positions and channel conditions change.</p>
+          <p class="description">This project involved the electromagnetic design of RIS unit cells and the development of feedback-driven adaptive beamforming techniques, enabling intelligent beam steering without prior knowledge of the receiver&#x27;s position. The beamforming techniques were experimentally validated on a 140-element wideband RIS prototype operating from 4.95 to 6.1 GHz, achieving up to 15 dB improvement in received signal power.</p>
+        </div>
       </article>
-      <article class="project" aria-labelledby="array-title">
+      <article class="project project--reverse" aria-labelledby="array-title">
         <div class="carousel" role="group" aria-label="Microstrip Antenna Array Design images">
           <figure class="slide">
             <a class="image-frame" href="assets/images/array-layout.webp" target="_blank" rel="noopener" aria-label="Open full-size image: 2 × 2 microstrip antenna array with corporate-feed network">
@@ -103,10 +105,12 @@
             <button type="button" class="next" aria-label="Next image in Microstrip Antenna Array Design">›</button>
           </div>
         </div>
-        <h2 id="array-title">Microstrip Antenna Array Design</h2>
-        <p class="project-subtitle">High-gain planar antenna arrays for wireless communications</p>
-        <p class="description">Microstrip antenna arrays combine the low-profile characteristics of individual patch antennas with enhanced gain and directivity, making them suitable for integration into wireless communication systems.</p>
-        <p class="description">This project involved the electromagnetic design and simulation of a linearly polarized 2 × 2 microstrip antenna array with a corporate-feed network using Ansys HFSS. The array was designed for broadside radiation at 3.5 GHz, achieving a simulated gain of 12.59 dB.</p>
+        <div class="project-copy">
+          <h2 id="array-title">Microstrip Antenna Array Design</h2>
+          <p class="project-subtitle">High-gain planar antenna arrays for wireless communications</p>
+          <p class="description">Microstrip antenna arrays combine the low-profile characteristics of individual patch antennas with enhanced gain and directivity, making them suitable for integration into wireless communication systems.</p>
+          <p class="description">This project involved the electromagnetic design and simulation of a linearly polarized 2 × 2 microstrip antenna array with a corporate-feed network using Ansys HFSS. The array was designed for broadside radiation at 3.5 GHz, achieving a simulated gain of 12.59 dB.</p>
+        </div>
       </article>
       <article class="project" aria-labelledby="hf-title">
         <div class="carousel" role="group" aria-label="Wideband HF Communication System images">
@@ -146,12 +150,14 @@
             <button type="button" class="next" aria-label="Next image in Wideband HF Communication System">›</button>
           </div>
         </div>
-        <h2 id="hf-title">Wideband HF Communication System</h2>
-        <p class="project-subtitle">High-speed data transmission over HF links</p>
-        <p class="description">High-frequency (HF) communications (3–30 MHz) enable long-distance connectivity beyond line of sight without relying on satellite infrastructure. However, conventional narrowband HF systems have limited data transmission capabilities, restricting their use for data-intensive applications.</p>
-        <p class="description">This project involved the development of a wideband OFDM-based transceiver targeted at high-speed data transmission over HF links, with configurable bandwidth and modulation schemes. The system was implemented using software-defined radios and successfully demonstrated file transfer and real-time video streaming in a laboratory environment.</p>
+        <div class="project-copy">
+          <h2 id="hf-title">Wideband HF Communication System</h2>
+          <p class="project-subtitle">High-speed data transmission over HF links</p>
+          <p class="description">High-frequency (HF) communications (3–30 MHz) enable long-distance connectivity beyond line of sight without relying on satellite infrastructure. However, conventional narrowband HF systems have limited data transmission capabilities, restricting their use for data-intensive applications.</p>
+          <p class="description">This project involved the development of a wideband OFDM-based transceiver targeted at high-speed data transmission over HF links, with configurable bandwidth and modulation schemes. The system was implemented using software-defined radios and successfully demonstrated file transfer and real-time video streaming in a laboratory environment.</p>
+        </div>
       </article>
-      <article class="project" aria-labelledby="rf-title">
+      <article class="project project--reverse" aria-labelledby="rf-title">
         <div class="carousel" role="group" aria-label="RF and Microwave Circuit Design images">
           <figure class="slide">
             <a class="image-frame" href="assets/images/rf-wilkinson-em.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Electromagnetic simulation of an unequal Wilkinson power divider">
@@ -195,10 +201,12 @@
             <button type="button" class="next" aria-label="Next image in RF and Microwave Circuit Design">›</button>
           </div>
         </div>
-        <h2 id="rf-title">RF and Microwave Circuit Design</h2>
-        <p class="project-subtitle">Passive circuit design for RF front-end applications</p>
-        <p class="description">Efficient power distribution, impedance matching and frequency selectivity are fundamental to RF front-end performance.</p>
-        <p class="description">This work involved the design and simulation of Wilkinson power dividers, impedance matching networks and low-pass filters using Keysight ADS. The designs were evaluated against electrical specifications for insertion loss, return loss, port isolation and frequency response.</p>
+        <div class="project-copy">
+          <h2 id="rf-title">RF and Microwave Circuit Design</h2>
+          <p class="project-subtitle">Passive circuit design for RF front-end applications</p>
+          <p class="description">Efficient power distribution, impedance matching and frequency selectivity are fundamental to RF front-end performance.</p>
+          <p class="description">This work involved the design and simulation of Wilkinson power dividers, impedance matching networks and low-pass filters using Keysight ADS. The designs were evaluated against electrical specifications for insertion loss, return loss, port isolation and frequency response.</p>
+        </div>
       </article>
       <article class="project" aria-labelledby="analog-title">
         <div class="carousel" role="group" aria-label="Analog Circuit Design and Characterization images">
@@ -220,12 +228,14 @@
             <button type="button" class="next" aria-label="Next image in Analog Circuit Design and Characterization">›</button>
           </div>
         </div>
-        <h2 id="analog-title">Analog Circuit Design and Characterization</h2>
-        <p class="project-subtitle">Circuit implementation and experimental validation</p>
-        <p class="description">This work involved the implementation, simulation and characterization of analog circuits, including passive filters, resonant networks and rectifier circuits. Circuit configurations and component values were evaluated against desired electrical responses, including gain, phase, bandwidth and transient behavior.</p>
-        <p class="description">Experimental measurements were compared with theoretical and simulated responses to investigate performance deviations arising from component nonidealities and source impedance.</p>
+        <div class="project-copy">
+          <h2 id="analog-title">Analog Circuit Design and Characterization</h2>
+          <p class="project-subtitle">Circuit implementation and experimental validation</p>
+          <p class="description">This work involved the implementation, simulation and characterization of analog circuits, including passive filters, resonant networks and rectifier circuits. Circuit configurations and component values were evaluated against desired electrical responses, including gain, phase, bandwidth and transient behavior.</p>
+          <p class="description">Experimental measurements were compared with theoretical and simulated responses to investigate performance deviations arising from component nonidealities and source impedance.</p>
+        </div>
       </article>
-      <article class="project" aria-labelledby="lidar-title">
+      <article class="project project--reverse" aria-labelledby="lidar-title">
         <div class="carousel" role="group" aria-label="Deep Learning for LiDAR-Based Perception images">
           <figure class="slide">
             <a class="image-frame" href="assets/images/lidar-bev.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Eight-channel BEV tensor visualization">
@@ -245,11 +255,13 @@
             <button type="button" class="next" aria-label="Next image in Deep Learning for LiDAR-Based Perception">›</button>
           </div>
         </div>
-        <h2 id="lidar-title">Deep Learning for LiDAR-Based Perception</h2>
-        <p class="project-subtitle">CNN-based object detection and perception robustness</p>
-        <p class="description">LiDAR-based perception systems rely on accurate object detection from three-dimensional point cloud data, particularly in autonomous systems where sensor reliability is critical.</p>
-        <p class="description">This project involved reproducing a published deep learning methodology that transforms LiDAR point clouds into multi-channel bird&#x27;s-eye-view representations for object detection. A convolutional neural network (CNN) was trained using PyTorch and evaluated to investigate its sensitivity to corrupted sensor inputs.</p>
-        <!-- Add the original paper citation here once its title or DOI is confirmed. -->
+        <div class="project-copy">
+          <h2 id="lidar-title">Deep Learning for LiDAR-Based Perception</h2>
+          <p class="project-subtitle">CNN-based object detection and perception robustness</p>
+          <p class="description">LiDAR-based perception systems rely on accurate object detection from three-dimensional point cloud data, particularly in autonomous systems where sensor reliability is critical.</p>
+          <p class="description">This project involved reproducing a published deep learning methodology that transforms LiDAR point clouds into multi-channel bird&#x27;s-eye-view representations for object detection. A convolutional neural network (CNN) was trained using PyTorch and evaluated to investigate its sensitivity to corrupted sensor inputs.</p>
+          <!-- Add the original paper citation here once its title or DOI is confirmed. -->
+        </div>
       </article>
     </div>
     <section class="tools" aria-labelledby="tools-title">
