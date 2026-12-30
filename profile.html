@@ -64,16 +64,18 @@
         .profile-work-link:focus-visible { outline: 2px solid #51453B; outline-offset: 4px; }
         .site-footer { background: #DBCEBE; color: #64564B; padding-block: 16px; }
         @media (min-width: 701px) {
-            .profile-portrait { transform: translateX(-12px); }
+            /* Center the portrait in the full space left of the biography. */
+            .profile-portrait { transform: translateX(calc(clamp(14px, 1.7vw, 22px) - 25vw + min(22vw, 280px))); }
         }
         @media (max-width: 950px) {
             .profile-body { width: 90%; gap: 28px; }
+            .profile-portrait { transform: translateX(calc(14px - 2.5vw)); }
             .profile-copy p { font-size: 15px; }
         }
         @media (max-width: 700px) {
             .profile-heading { font-size: clamp(32px, 7vw, 42px); }
             .profile-body { grid-template-columns: 1fr; gap: 26px; width: 86%; padding-block: 30px 38px; }
-            .profile-portrait { max-width: 300px; justify-self: center; }
+            .profile-portrait { max-width: 300px; justify-self: center; transform: none; }
         }
     </style>
 </head>
