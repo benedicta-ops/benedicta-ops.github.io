@@ -312,3 +312,27 @@ button:focus-visible {
 .project .description { color: #F1E7DB; }
 .carousel-controls button:hover { background: #78695D; }
 .site-footer { background: #DBCEBE; color: #64564B; padding-block: 16px; }
+
+/* Light comparison: cream content area and the Profile's warm taupe accent. */
+:root {
+    color-scheme: light;
+    --background: #EAE0D3;
+    --cream: #DBCEBE;
+    --sand: #BEAF9C;
+    --taupe: #67574A;
+    --accent: #8E7055;
+    --text: #40362E;
+}
+.work { padding-top: 0; }
+.work h1 {
+    padding: 16px 0;
+    background: #78695D;
+    color: #FAF4EA;
+    box-shadow: 0 0 0 100vmax #78695D;
+    clip-path: inset(0 -100vmax);
+}
+.project .description { color: #40362E; }
+.project-subtitle { color: #67574A; }
+.carousel-controls button { color: #67574A; border-color: #BEAF9C; }
+.carousel-controls button:hover { background: #D6C6B5; color: #40362E; }
+.image-count, .tools p { color: #67574A; }
