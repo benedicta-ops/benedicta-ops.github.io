@@ -295,3 +295,12 @@ a {
     .wave-container svg { width: 100%; max-height: 100%; overflow: visible; transform: translateY(-5%); }
     .home-content { grid-column: 1; }
 }
+
+/* Give the waveform a diagonal sweep from the lower cream edge to the upper taupe field. */
+@media (min-width: 701px) {
+    .wave-container { inset: 0 0 0 36%; }
+    .wave-container svg { transform: none; }
+}
+@media (max-width: 700px) {
+    .wave-container svg { transform: none; }
+}
