@@ -11,40 +11,41 @@
     <style>
         body { background: #EAE0D3; }
         .site-header { background: #F2EBE1; border-color: #D8C9B8; padding-block: 20px; }
-        .contact { flex: 1; display: flex; flex-direction: column; }
-        .contact-intro { background: #78695D; color: #FFF9F0; text-align: center; padding: 21px 6% 23px; }
-        .intro-inner { max-width: 850px; margin: 0 auto; width: 100%; }
-        .contact h1 { font-family: var(--heading-font); font-size: clamp(38px, 4vw, 53px); font-weight: 500; line-height: 1.1; margin-bottom: 12px; }
-        .intro-inner p { font-size: clamp(14px, 1.1vw, 16px); line-height: 1.65; color: #FFF9F0; }
-        .contact-photo { margin: 0; }
-        .contact-photo img { display: block; height: clamp(290px, 40vh, 400px); width: auto; max-width: 100%; object-fit: contain; }
-        .contact-details { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; background: #EAE0D3; padding: 24px 6% 28px; min-width: 0; }
-        .details-inner { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); width: min(100%, 1080px); align-items: start; gap: 45px; border-top: 1px solid #CEBDAC; padding-top: 24px; }
-        .email-group { min-width: 0; }
+        .contact { flex: 1; display: grid; grid-template-columns: minmax(0, 43%) minmax(0, 1fr); }
+        .contact-intro { background: #78695D; color: #FFF9F0; display: flex; align-items: center; justify-content: center; padding: clamp(35px, 5.5vw, 88px); }
+        .intro-inner { max-width: 470px; width: 100%; }
+        .contact h1 { font-family: var(--heading-font); font-size: clamp(49px, 6.2vw, 92px); font-weight: 500; line-height: 1.01; letter-spacing: -1.4px; margin-bottom: 29px; }
+        .intro-inner p { font-size: clamp(15px, 1.2vw, 17px); line-height: 1.75; color: #FFF9F0; }
+        .contact-details { display: flex; align-items: center; justify-content: center; background: #EAE0D3; padding: clamp(30px, 5vw, 84px); min-width: 0; }
+        .details-inner { width: 100%; max-width: 650px; }
         .contact-label { text-transform: uppercase; letter-spacing: 1.7px; font-size: 11px; font-weight: 600; color: #64564B; margin-bottom: 12px; }
-        .email-address { display: inline-block; font-family: var(--heading-font); font-size: clamp(25px, 2.65vw, 37px); font-weight: 600; line-height: 1.15; color: #40362E; overflow-wrap: anywhere; text-decoration: underline; text-decoration-color: #AD967F; text-decoration-thickness: 1px; text-underline-offset: 7px; }
+        .email-address { display: inline-block; font-family: var(--heading-font); font-size: clamp(23px, 3vw, 43px); font-weight: 600; line-height: 1.15; color: #40362E; overflow-wrap: anywhere; text-decoration: underline; text-decoration-color: #AD967F; text-decoration-thickness: 1px; text-underline-offset: 7px; }
         .email-address:hover { color: #755840; text-decoration-color: currentColor; }
-        .contact-actions { display: flex; flex-wrap: wrap; gap: 10px 12px; margin-top: 16px; align-items: center; }
+        .contact-actions { display: flex; flex-wrap: wrap; gap: 10px 12px; margin-top: 22px; align-items: center; }
         .contact-action { display: inline-flex; justify-content: center; align-items: center; gap: 13px; background: #51453B; color: #FAF4EA; border: 1px solid #51453B; padding: 12px 18px; font: 500 14px var(--body-font); cursor: pointer; min-height: 44px; }
         .contact-action:hover { background: #3C332C; }
         .copy-email { background: transparent; color: #51453B; border-color: #AB9783; }
         .copy-email:hover { background: #DBCEBE; }
         .contact-action[hidden] { display: none; }
         .copy-status { font-size: 13px; color: #51453B; }
-        .contact-secondary { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 26px; }
+        .contact-secondary { border-top: 1px solid #CEBDAC; padding-top: 28px; margin-top: 35px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; }
         .secondary-value { display: inline-block; font-size: 16px; font-weight: 500; color: #40362E; }
         .linked { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
         .linked:hover { color: #755840; }
         .relocation { display: block; font-size: 13px; color: #64564B; margin-top: 5px; }
         .contact a:focus-visible, .contact button:focus-visible { outline: 2px solid #51453B; outline-offset: 5px; }
         .site-footer { background: #DBCEBE; color: #64564B; padding-block: 16px; }
-        @media(max-width: 800px) {
-            .contact-intro { padding: 25px 7% 27px; }
-            .contact-details { padding: 25px 7% 34px; }
-            .contact-photo img { height: 320px; }
-            .details-inner { grid-template-columns: 1fr; gap: 24px; }
-            .contact-secondary { gap: 18px; }
+        @media(max-width: 900px) {
+            .contact-intro { padding: 38px 30px; }
+            .contact-details { padding: 38px 30px; }
+        }
+        @media(max-width: 700px) {
+            .contact { grid-template-columns: 1fr; }
+            .contact-intro { padding: 54px 7% 49px; }
+            .contact h1 { margin-bottom: 21px; font-size: 61px; }
+            .contact-details { padding: 44px 7% 50px; }
             .email-address { font-size: clamp(25px, 6.3vw, 36px); }
+            .contact-secondary { gap: 18px; }
         }
         @media(max-width: 360px) {
             .contact-secondary { grid-template-columns: 1fr; }
@@ -71,18 +72,13 @@
             </div>
         </section>
         <section class="contact-details" aria-label="Contact details">
-                <figure class="contact-photo">
-                    <img src="assets/images/contact-lab.webp" width="1152" height="2048" alt="Benedicta in the lab with RF test equipment in the background" decoding="async">
-                </figure>
             <div class="details-inner">
-                <div class="email-group">
                 <div class="contact-label">Email</div>
                 <a class="email-address" href="mailto:bandohmensah.official@gmail.com">bandohmensah.official@gmail.com</a>
                 <div class="contact-actions">
                     <a class="contact-action" href="mailto:bandohmensah.official@gmail.com">Send email <span aria-hidden="true">↗</span></a>
                     <button class="contact-action copy-email" type="button" hidden>Copy email</button>
                     <span class="copy-status" role="status"></span>
-                </div>
                 </div>
                 <div class="contact-secondary">
                     <div>
