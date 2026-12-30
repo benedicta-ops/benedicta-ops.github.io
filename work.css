@@ -336,3 +336,25 @@ button:focus-visible {
 .carousel-controls button { color: #67574A; border-color: #BEAF9C; }
 .carousel-controls button:hover { background: #D6C6B5; color: #40362E; }
 .image-count, .tools p { color: #67574A; }
+
+/* Even project rhythm and a compact, categorized technology section. */
+.project-grid { row-gap: 38px; }
+.project { column-gap: 36px; align-items: start; }
+.project .carousel, .project-copy { margin-top: 0; }
+.project h2 { margin-bottom: 6px; }
+.project-subtitle { margin-bottom: 10px; }
+.project .description { line-height: 1.58; margin-bottom: 9px; }
+.tools { margin-top: 44px; padding: 0 0 8px; }
+.tools h2 { margin-bottom: 18px; }
+.tool-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 14px; text-align: left; }
+.tool-group { background: #F2EBE1; border: 1px solid #CFBFAE; padding: 18px 16px; min-width: 0; }
+.tool-group h3 { font: 500 15px/1.4 var(--body-font); color: #40362E; margin-bottom: 12px; }
+.tool-group ul { display: flex; flex-wrap: wrap; gap: 7px; list-style: none; align-content: start; }
+.tool-group li { font-size: 13px; line-height: 1.4; color: #51453B; background: #E2D6C7; border-radius: 3px; padding: 5px 8px; }
+@media (max-width: 1000px) { .tool-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .project { column-gap: 26px; } }
+@media (max-width: 750px) {
+    .project-grid { row-gap: 32px; }
+    .project .carousel { margin-bottom: 14px; }
+    .tools { margin-top: 36px; }
+}
+@media (max-width: 460px) { .tool-grid { grid-template-columns: 1fr; gap: 10px; } }
