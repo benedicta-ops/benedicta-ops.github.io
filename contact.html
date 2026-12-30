@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Benedicta Andoh-Mensah</title>
+    <link rel="stylesheet" href="style.css?v=warm1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <style>
+        body { background: #EAE0D3; }
+        .site-header { background: #F2EBE1; border-color: #D8C9B8; padding-block: 20px; }
+        .contact { flex: 1; display: grid; grid-template-columns: minmax(0, 43%) minmax(0, 1fr); }
+        .contact-intro { background: #78695D; color: #FFF9F0; display: flex; align-items: center; justify-content: center; padding: clamp(35px, 5.5vw, 88px); }
+        .intro-inner { max-width: 470px; width: 100%; }
+        .contact h1 { font-family: var(--heading-font); font-size: clamp(49px, 6.2vw, 92px); font-weight: 500; line-height: 1.01; letter-spacing: -1.4px; margin-bottom: 29px; }
+        .intro-inner p { font-size: clamp(15px, 1.2vw, 17px); line-height: 1.75; color: #FFF9F0; }
+        .contact-details { display: flex; align-items: center; justify-content: center; background: #EAE0D3; padding: clamp(30px, 5vw, 84px); min-width: 0; }
+        .details-inner { width: 100%; max-width: 650px; }
+        .contact-label { text-transform: uppercase; letter-spacing: 1.7px; font-size: 11px; font-weight: 600; color: #64564B; margin-bottom: 12px; }
+        .email-address { display: inline-block; font-family: var(--heading-font); font-size: clamp(23px, 3vw, 43px); font-weight: 600; line-height: 1.15; color: #40362E; overflow-wrap: anywhere; text-decoration: underline; text-decoration-color: #AD967F; text-decoration-thickness: 1px; text-underline-offset: 7px; }
+        .email-address:hover { color: #755840; text-decoration-color: currentColor; }
+        .contact-actions { display: flex; flex-wrap: wrap; gap: 10px 12px; margin-top: 22px; align-items: center; }
+        .contact-action { display: inline-flex; justify-content: center; align-items: center; gap: 13px; background: #51453B; color: #FAF4EA; border: 1px solid #51453B; padding: 12px 18px; font: 500 14px var(--body-font); cursor: pointer; min-height: 44px; }
+        .contact-action:hover { background: #3C332C; }
+        .copy-email { background: transparent; color: #51453B; border-color: #AB9783; }
+        .copy-email:hover { background: #DBCEBE; }
+        .contact-action[hidden] { display: none; }
+        .copy-status { font-size: 13px; color: #51453B; }
+        .contact-secondary { border-top: 1px solid #CEBDAC; padding-top: 28px; margin-top: 35px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; }
+        .secondary-value { display: inline-block; font-size: 16px; font-weight: 500; color: #40362E; }
+        .linked { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+        .linked:hover { color: #755840; }
+        .relocation { display: block; font-size: 13px; color: #64564B; margin-top: 5px; }
+        .contact a:focus-visible, .contact button:focus-visible { outline: 2px solid #51453B; outline-offset: 5px; }
+        .site-footer { background: #DBCEBE; color: #64564B; padding-block: 16px; }
+        @media(max-width: 900px) {
+            .contact-intro { padding: 38px 30px; }
+            .contact-details { padding: 38px 30px; }
+        }
+        @media(max-width: 700px) {
+            .contact { grid-template-columns: 1fr; }
+            .contact-intro { padding: 54px 7% 49px; }
+            .contact h1 { margin-bottom: 21px; font-size: 61px; }
+            .contact-details { padding: 44px 7% 50px; }
+            .email-address { font-size: clamp(25px, 6.3vw, 36px); }
+            .contact-secondary { gap: 18px; }
+        }
+        @media(max-width: 360px) {
+            .contact-secondary { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <nav aria-label="Main navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="work.html">Work</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="contact">
+        <section class="contact-intro" aria-labelledby="contact-heading">
+            <div class="intro-inner">
+                <h1 id="contact-heading">Get in touch.</h1>
+                <p>I'm currently open to opportunities across physical-layer wireless systems, RF hardware, and system testing. Feel free to reach out if you'd like to discuss a role, project, or collaboration.</p>
+            </div>
+        </section>
+        <section class="contact-details" aria-label="Contact details">
+            <div class="details-inner">
+                <div class="contact-label">Email</div>
+                <a class="email-address" href="mailto:bandohmensah.official@gmail.com">bandohmensah.official@gmail.com</a>
+                <div class="contact-actions">
+                    <a class="contact-action" href="mailto:bandohmensah.official@gmail.com">Send email <span aria-hidden="true">↗</span></a>
+                    <button class="contact-action copy-email" type="button" hidden>Copy email</button>
+                    <span class="copy-status" role="status"></span>
+                </div>
+                <div class="contact-secondary">
+                    <div>
+                        <div class="contact-label">LinkedIn</div>
+                        <a class="secondary-value linked" href="https://www.linkedin.com/in/benedictaandohmensahofficial" target="_blank" rel="noopener">Benedicta Andoh-Mensah <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div>
+                        <div class="contact-label">Location</div>
+                        <span class="secondary-value">Greensboro, NC</span>
+                        <span class="relocation">Open to relocation</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 Benedicta Andoh-Mensah</p>
+    </footer>
+    <script>
+        const copyButton = document.querySelector('.copy-email');
+        const email = document.querySelector('.email-address');
+        const status = document.querySelector('.copy-status');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            copyButton.hidden = false;
+            copyButton.addEventListener('click', async () => {
+                try {
+                    await navigator.clipboard.writeText(email.textContent.trim());
+                    status.textContent = 'Email copied.';
+                } catch {
+                    status.textContent = 'Please select and copy the email address.';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
