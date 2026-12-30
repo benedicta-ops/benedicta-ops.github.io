@@ -358,3 +358,11 @@ button:focus-visible {
     .tools { margin-top: 36px; }
 }
 @media (max-width: 460px) { .tool-grid { grid-template-columns: 1fr; gap: 10px; } }
+
+/* Align the heading and individual tool labels to the same two project columns. */
+.tools { display: grid; grid-template-columns: minmax(0,42%) minmax(0,1fr); column-gap: 36px; align-items: start; text-align: left; margin-top: 38px; padding-bottom: 8px; }
+.tools h2 { margin: 0; text-align: left; }
+.tool-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 7px; align-items: flex-start; padding-top: 3px; }
+.tool-tags li { background: #D9CBBB; color: #51453B; font-size: 13px; line-height: 1.4; padding: 6px 10px; border: 1px solid #CCBBA8; border-radius: 2px; white-space: nowrap; }
+@media (max-width: 1000px) { .tools { column-gap: 26px; } }
+@media (max-width: 750px) { .tools { display: block; } .tools h2 { margin-bottom: 12px; } }
