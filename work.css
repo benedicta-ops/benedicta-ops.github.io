@@ -366,3 +366,8 @@ button:focus-visible {
 .tool-tags li { background: #D9CBBB; color: #51453B; font-size: 13px; line-height: 1.4; padding: 6px 10px; border: 1px solid #CCBBA8; border-radius: 2px; white-space: nowrap; }
 @media (max-width: 1000px) { .tools { column-gap: 26px; } }
 @media (max-width: 750px) { .tools { display: block; } .tools h2 { margin-bottom: 12px; } }
+
+/* Bring the tools caption closer to the tags, centered vertically. */
+.tools { align-items: center; }
+.tools h2 { justify-self: end; text-align: center; margin-right: 8px; }
+@media (max-width: 750px) { .tools h2 { text-align: left; margin-right: 0; } }
