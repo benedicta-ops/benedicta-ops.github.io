@@ -302,6 +302,30 @@ a {
     @media (min-width: 1000px) {
         .home { grid-template-columns: 43% 57%; }
     }
+        .home-opportunity {
+            margin-top: 25px;
+            max-width: 420px;
+            padding-right: 25px;
+            color: #332921;
+            font-size: clamp(15px, 1.15vw, 18px);
+            line-height: 1.65;
+        }
+        .home-work-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 16px;
+            margin-top: 24px;
+            padding: 12px 20px;
+            font-size: 14px;
+            font-weight: 500;
+            color: #FFF9F0;
+            background: #51453B;
+        }
+        .home-work-link:hover { background: #3C332C; }
+        .home-work-link:focus-visible { outline: 2px solid #51453B; outline-offset: 4px; }
+        @media (max-width: 700px) {
+            .home-opportunity { margin-inline: auto; padding-right: 0; }
+        }
     </style>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -345,7 +369,8 @@ a {
 
             <div class="accent-line"></div>
 
-            <!-- Professional subtitle can be added here later -->
+            <p class="home-opportunity">Open to opportunities in physical-layer wireless systems, RF hardware, and system testing.</p>
+            <a class="home-work-link" href="work.html">Explore my work <span aria-hidden="true">→</span></a>
 
         </div>
 

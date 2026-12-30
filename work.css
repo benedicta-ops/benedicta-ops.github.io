@@ -371,3 +371,11 @@ button:focus-visible {
 .tools { align-items: center; }
 .tools h2 { justify-self: center; text-align: center; margin-right: 0; }
 @media (max-width: 750px) { .tools h2 { text-align: left; margin-right: 0; } }
+
+/* Readability: use the deeper resume text palette without changing project layout. */
+:root { --text: #241B15; }
+.project h2, .tools h2 { color: #241B15; }
+.project .description { color: #28211C; }
+.project-subtitle { color: #49372B; font-weight: 500; }
+.tool-tags li { color: #2C2018; }
+.image-count, .carousel-controls button { color: #49372B; }

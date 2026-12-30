@@ -21,20 +21,22 @@
             background: #EAE0D3;
         }
         .profile-visual {
-            background: #78695D;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: clamp(35px, 5vw, 72px);
+            background: #B8ABA0;
+            position: relative;
+            overflow: hidden;
+            min-height: 0;
         }
         .profile-portrait {
-            width: min(100%, 390px);
+            position: absolute;
+            inset: 0;
             margin: 0;
         }
         .profile-portrait img {
             display: block;
             width: 100%;
-            height: auto;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 33%;
         }
         .profile-copy {
             min-width: 0;
@@ -44,49 +46,36 @@
             padding: clamp(32px, 5vw, 74px) clamp(30px, 6vw, 94px);
         }
         .profile-heading {
-            font-family: var(--heading-font);
-            font-size: clamp(38px, 4vw, 56px);
-            font-weight: 500;
-            letter-spacing: -0.7px;
-            line-height: 1.05;
-            margin-bottom: 24px;
-            color: #40362E;
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+            clip-path: inset(50%);
+            white-space: nowrap;
         }
         .profile-copy p {
             font-family: var(--body-font);
             font-size: 16px;
             font-weight: 400;
             line-height: 1.7;
-            color: #3F3831;
-            margin-bottom: 17px;
+            color: #28211C;
+            margin-bottom: 20px;
         }
-        .profile-copy p:last-of-type { margin-bottom: 24px; }
-        .profile-work-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 15px;
-            padding: 12px 20px;
-            background: #51453B;
-            color: #FAF4EA;
-            font-size: 14px;
-            font-weight: 500;
-            transition: background-color 0.2s ease;
-        }
-        .profile-work-link:hover { background: #3C332C; }
+        .profile-copy p:last-of-type { margin-bottom: 0; }
+        .profile-work-link { font-weight: 600; color: #51453B; text-decoration: underline; text-underline-offset: 4px; }
+        .profile-work-link:hover { color: #755840; }
         .profile-work-link:focus-visible { outline: 2px solid #51453B; outline-offset: 4px; }
         .site-footer { background: #DBCEBE; color: #64564B; padding-block: 16px; }
         @media (max-width: 950px) {
             .profile { grid-template-columns: minmax(0, 37%) minmax(0, 1fr); }
-            .profile-visual { padding: 30px; }
             .profile-copy { padding: 35px 32px; }
             .profile-copy p { font-size: 15px; }
         }
         @media (max-width: 700px) {
             .profile { grid-template-columns: 1fr; }
-            .profile-visual { padding: 32px 44px; }
-            .profile-portrait { max-width: 280px; }
+            .profile-visual { aspect-ratio: 5 / 6; max-height: 540px; }
+            .profile-portrait img { object-position: center 30%; }
             .profile-copy { padding: 30px 7% 38px; }
-            .profile-heading { font-size: 40px; margin-bottom: 18px; }
         }
     </style>
 </head>
@@ -111,9 +100,9 @@
         <section class="profile-copy" aria-labelledby="profile-heading">
             <h1 class="profile-heading" id="profile-heading">Profile</h1>
             <p>Benedicta is an RF and Wireless Systems Engineer with experience in system design, integration, and testing. She has worked on projects and conducted research involving advanced antenna technologies, RF and microwave circuit design, and wireless system implementation for current and emerging applications, including cellular communications, Wi-Fi, HF communications, and localization.</p>
-            <p>Benedicta started her career in telecommunications, working on large-scale cellular network operations and performance. Her work involved maintaining network nodes, troubleshooting system failures, and analyzing performance trends to predict degradation and guide preventive maintenance.</p>
-            <p>She is looking for her next role in industry R&amp;D and product development, contributing to physical-layer system design and RF hardware engineering. Explore some of her work below.</p>
-            <a class="profile-work-link" href="work.html">Selected Work <span aria-hidden="true">→</span></a>
+            <p>Benedicta started her career in telecommunications, working on large-scale cellular network operations and performance. Her work involved maintaining network nodes, collaborating across engineering teams to troubleshoot system failures, and analyzing performance trends to predict degradation and guide preventive maintenance.</p>
+            <p>She learns new tools and systems quickly, communicates clearly across teams, and focuses on building and testing reliable designs. She holds a B.S. in Telecommunication Engineering and an M.S. in Electrical Engineering.</p>
+            <p>She is looking for her next role in industry R&amp;D and product development, contributing to physical-layer system design, RF hardware engineering, and system testing. See some of her work <a class="profile-work-link" href="work.html">here</a>.</p>
         </section>
     </main>
     <footer class="site-footer">
