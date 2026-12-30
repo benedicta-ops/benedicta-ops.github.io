@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | Benedicta Andoh-Mensah</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <style>
+        .profile { flex: 1; display: flex; align-items: center; width: min(88%, 1080px); margin: 0 auto; padding: 48px 0; }
+        .profile-copy { width: 100%; max-width: 760px; margin: 0 auto; }
+        .profile-copy p { font-size: 16px; line-height: 1.8; margin-bottom: 20px; }
+        .profile-copy p:last-of-type { margin-bottom: 22px; }
+        .profile-heading { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+        .profile-work-link { display: inline-block; color: var(--text); border-bottom: 1px solid var(--accent); padding: 5px 0; font-size: 15px; font-weight: 500; }
+        .profile-work-link:hover { color: #795d42; }
+        a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+        @media (max-width: 700px) {
+            .profile { width: 88%; padding: 32px 0; }
+            .profile-copy p { font-size: 15px; line-height: 1.7; margin-bottom: 18px; }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <nav aria-label="Main navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html" class="active" aria-current="page">Profile</a></li>
+                <li><a href="work.html">Work</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="profile">
+        <section class="profile-copy" aria-labelledby="profile-heading">
+            <h1 class="profile-heading" id="profile-heading">Profile</h1>
+            <p>Benedicta is an RF and Wireless Systems Engineer with experience in system design, integration, and testing. She has worked on projects and conducted research involving advanced antenna technologies, RF and microwave circuit design, and wireless system implementation for current and emerging applications, including cellular communications, Wi-Fi, HF communications, and localization.</p>
+            <p>Benedicta started her career in telecommunications, working on large-scale cellular network operations and performance. Her work involved maintaining network nodes, troubleshooting system failures, and analyzing performance trends to predict degradation and guide preventive maintenance.</p>
+            <p>She is looking for her next role in industry R&amp;D and product development, contributing to physical-layer system design and RF hardware engineering. Explore some of her work below.</p>
+            <a class="profile-work-link" href="work.html">Selected Work <span aria-hidden="true">→</span></a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 Benedicta Andoh-Mensah</p>
+    </footer>
+</body>
+</html>
