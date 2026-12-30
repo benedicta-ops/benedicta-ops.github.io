@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Benedicta Andoh-Mensah</title>
+    <link rel="stylesheet" href="style.css?v=warm1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <style>
+        body { background: #EAE0D3; }
+        .site-header { background: #F2EBE1; border-color: #D8C9B8; padding-block: 20px; }
+        .resume { flex: 1; width: min(100% - 48px, 900px); margin: 0 auto; padding: 32px 0 36px; }
+        .resume-top { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 18px; }
+        .resume h1 { font-family: var(--heading-font); font-size: clamp(36px, 4vw, 50px); font-weight: 500; }
+        .resume-download { display: inline-block; padding: 12px 20px; background: #51453B; color: #FAF4EA; font-size: 14px; font-weight: 500; }
+        .resume-download:hover { background: #3C332C; }
+        .resume-download:focus-visible { outline: 2px solid #51453B; outline-offset: 4px; }
+        .resume-preview { display: block; width: 100%; height: max(480px, calc(100vh - 230px)); border: 0; background: #DBCEBE; }
+        .site-footer { background: #DBCEBE; color: #64564B; padding-block: 16px; }
+        .mobile-open { display: none; }
+        @media (max-width: 700px) {
+            .resume { width: 86%; padding-block: 35px; }
+            .resume-top { flex-wrap: wrap; }
+            .resume-preview { display: none; }
+            .mobile-open { display: inline-block; margin-top: 16px; text-decoration: underline; text-underline-offset: 4px; }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <nav aria-label="Main navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="work.html">Work</a></li>
+                <li><a href="resume.html" class="active" aria-current="page">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="resume">
+        <div class="resume-top">
+            <h1>Resume</h1>
+            <a class="resume-download" href="assets/Benedicta-Andoh-Mensah-Resume.pdf" download>Download PDF</a>
+        </div>
+        <object class="resume-preview" data="assets/Benedicta-Andoh-Mensah-Resume.pdf#view=FitH" type="application/pdf" aria-label="Benedicta Andoh-Mensah's resume">
+            <p><a href="assets/Benedicta-Andoh-Mensah-Resume.pdf">Open resume (PDF)</a></p>
+        </object>
+        <a class="mobile-open" href="assets/Benedicta-Andoh-Mensah-Resume.pdf" target="_blank" rel="noopener">View resume (PDF)</a>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2026 Benedicta Andoh-Mensah</p>
+    </footer>
+</body>
+</html>
