@@ -9,86 +9,93 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
     <style>
+        /* A full-width editorial split, rather than a white-space layout. */
+        body { background: #EAE0D3; }
+        .site-header { background: #F2EBE1; border-color: #D8C9B8; padding-block: 20px; }
         .profile {
             flex: 1;
             display: grid;
-            grid-template-columns: minmax(0, 310px) minmax(0, 1fr);
-            align-content: center;
+            grid-template-columns: minmax(0, 39%) minmax(0, 1fr);
+            align-items: stretch;
+            width: 100%;
+            background: #EAE0D3;
+        }
+        .profile-visual {
+            background: #78695D;
+            display: flex;
             align-items: center;
-            gap: clamp(32px, 5vw, 68px);
-            width: min(88%, 1080px);
-            margin: 0 auto;
-            padding: 48px 0;
+            justify-content: center;
+            padding: clamp(35px, 5vw, 72px);
         }
         .profile-portrait {
-            width: 100%;
+            width: min(100%, 390px);
             margin: 0;
-            background: var(--cream);
-            overflow: hidden;
+            position: relative;
+            isolation: isolate;
+        }
+        .profile-portrait::before {
+            content: "";
+            position: absolute;
+            inset: 12px -12px -12px 12px;
+            border: 1px solid #C3B2A0;
+            z-index: -1;
         }
         .profile-portrait img {
             display: block;
             width: 100%;
             height: auto;
         }
-        .profile-copy { min-width: 0; }
-        .profile-copy p {
-            font-size: 16px;
-            line-height: 1.72;
-            margin-bottom: 18px;
+        .profile-copy {
+            min-width: 0;
+            align-self: center;
+            width: 100%;
+            max-width: 900px;
+            padding: clamp(32px, 5vw, 74px) clamp(30px, 6vw, 94px);
         }
-        .profile-lead {
-            display: block;
-            font-family: var(--heading-font);
-            font-size: clamp(28px, 2.6vw, 36px);
-            font-weight: 500;
-            line-height: 1.2;
-            margin-bottom: 16px;
-            color: var(--text);
-        }
-        .profile-copy p:last-of-type { margin-bottom: 22px; }
         .profile-heading {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            padding: 0;
-            margin: -1px;
-            overflow: hidden;
-            clip-path: inset(50%);
-            white-space: nowrap;
-            border: 0;
+            font-family: var(--heading-font);
+            font-size: clamp(38px, 4vw, 56px);
+            font-weight: 500;
+            letter-spacing: -0.7px;
+            line-height: 1.05;
+            margin-bottom: 24px;
+            color: #40362E;
         }
+        .profile-copy p {
+            font-family: var(--body-font);
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 1.7;
+            color: #3F3831;
+            margin-bottom: 17px;
+        }
+        .profile-copy p:last-of-type { margin-bottom: 24px; }
         .profile-work-link {
             display: inline-flex;
             align-items: center;
-            gap: 12px;
-            padding: 10px 17px;
-            border: 1px solid var(--sand);
-            background: var(--cream);
-            color: var(--text);
+            gap: 15px;
+            padding: 12px 20px;
+            background: #51453B;
+            color: #FAF4EA;
             font-size: 14px;
             font-weight: 500;
-            transition: background-color 0.2s ease, border-color 0.2s ease;
+            transition: background-color 0.2s ease;
         }
-        .profile-work-link:hover {
-            background: #E4D9C9;
-            border-color: var(--accent);
-        }
-        a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+        .profile-work-link:hover { background: #3C332C; }
+        .profile-work-link:focus-visible { outline: 2px solid #51453B; outline-offset: 4px; }
+        .site-footer { background: #DBCEBE; color: #64564B; padding-block: 16px; }
         @media (max-width: 950px) {
-            .profile { grid-template-columns: minmax(0, 240px) minmax(0, 1fr); gap: 32px; }
+            .profile { grid-template-columns: minmax(0, 37%) minmax(0, 1fr); }
+            .profile-visual { padding: 30px; }
+            .profile-copy { padding: 35px 32px; }
             .profile-copy p { font-size: 15px; }
         }
         @media (max-width: 700px) {
-            .profile {
-                grid-template-columns: 1fr;
-                width: 88%;
-                padding: 32px 0 40px;
-                gap: 27px;
-            }
-            .profile-portrait { max-width: 260px; margin: 0 auto; }
-            .profile-copy p { font-size: 15px; line-height: 1.7; }
-            .profile-lead { font-size: 30px; }
+            .profile { grid-template-columns: 1fr; }
+            .profile-visual { padding: 32px 44px 44px; }
+            .profile-portrait { max-width: 280px; }
+            .profile-copy { padding: 30px 7% 38px; }
+            .profile-heading { font-size: 40px; margin-bottom: 18px; }
         }
     </style>
 </head>
@@ -105,12 +112,14 @@
         </nav>
     </header>
     <main class="profile">
+        <div class="profile-visual">
         <figure class="profile-portrait">
             <img src="assets/images/profile.svg" width="1051" height="1203" alt="Portrait of Benedicta Andoh-Mensah" decoding="async">
         </figure>
+        </div>
         <section class="profile-copy" aria-labelledby="profile-heading">
             <h1 class="profile-heading" id="profile-heading">Profile</h1>
-            <p><span class="profile-lead">Benedicta is an RF and Wireless Systems Engineer with experience in system design, integration, and testing.</span> She has worked on projects and conducted research involving advanced antenna technologies, RF and microwave circuit design, and wireless system implementation for current and emerging applications, including cellular communications, Wi-Fi, HF communications, and localization.</p>
+            <p>Benedicta is an RF and Wireless Systems Engineer with experience in system design, integration, and testing. She has worked on projects and conducted research involving advanced antenna technologies, RF and microwave circuit design, and wireless system implementation for current and emerging applications, including cellular communications, Wi-Fi, HF communications, and localization.</p>
             <p>Benedicta started her career in telecommunications, working on large-scale cellular network operations and performance. Her work involved maintaining network nodes, troubleshooting system failures, and analyzing performance trends to predict degradation and guide preventive maintenance.</p>
             <p>She is looking for her next role in industry R&amp;D and product development, contributing to physical-layer system design and RF hardware engineering. Explore some of her work below.</p>
             <a class="profile-work-link" href="work.html">Selected Work <span aria-hidden="true">→</span></a>
