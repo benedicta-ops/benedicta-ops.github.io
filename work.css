@@ -295,3 +295,20 @@ button:focus-visible {
 .image-frame { height: var(--frame-height, auto); }
 .image-frame .cropped-preview { display: block; width: 100%; height: 100%; }
 .carousel-controls { position: relative; z-index: 1; }
+
+/* Profile-inspired warm neutrals; preserve the dark project presentation. */
+:root {
+    --background: #51453B;
+    --cream: #DBCEBE;
+    --sand: #9B8977;
+    --taupe: #E2D4C4;
+    --accent: #E8D2B9;
+    --text: #FAF4EA;
+}
+.site-header { background: #F2EBE1; border-bottom: 1px solid #D8C9B8; padding-block: 20px; color-scheme: light; }
+.site-header .nav-links a { color: #64564B; }
+.site-header .nav-links a:hover, .site-header .nav-links a.active { color: #40362E; }
+.site-header .nav-links a.active::after, .site-header .nav-links a:hover::after { background: #8E7055; }
+.project .description { color: #F1E7DB; }
+.carousel-controls button:hover { background: #78695D; }
+.site-footer { background: #DBCEBE; color: #64564B; padding-block: 16px; }
