@@ -9,29 +9,38 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
     <style>
-        /* A full-width editorial split, rather than a white-space layout. */
         body { background: #EAE0D3; }
         .site-header { background: #F2EBE1; border-color: #D8C9B8; padding-block: 20px; }
         .profile {
             flex: 1;
-            display: grid;
-            grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
-            align-items: stretch;
+            display: flex;
+            flex-direction: column;
             width: 100%;
             background: #EAE0D3;
         }
-        .profile-visual {
-            background: linear-gradient(to right, #B8ABA0 0 66%, #EAE0D3 66% 100%);
+        .profile-heading {
+            margin: 0;
+            padding: 18px 24px 20px;
+            background: #78695D;
+            color: #FFF6E9;
+            text-align: center;
+            font-family: var(--heading-font);
+            font-size: clamp(34px, 4vw, 49px);
+            line-height: 1.12;
+            font-weight: 500;
+        }
+        .profile-body {
+            width: min(88%, 1120px);
+            margin: auto;
+            padding-block: clamp(32px, 5vh, 56px);
             display: grid;
-            place-items: center;
-            padding: 40px 0;
-            min-height: 0;
+            grid-template-columns: minmax(0, 32fr) minmax(0, 68fr);
+            align-items: start;
+            gap: clamp(28px, 3.4vw, 44px);
         }
         .profile-portrait {
-            width: 75%;
-            max-width: 360px;
-            justify-self: end;
-            margin: 0 clamp(16px, 3vw, 48px) 0 0;
+            width: 100%;
+            margin: 0;
         }
         .profile-portrait img {
             display: block;
@@ -40,18 +49,6 @@
         }
         .profile-copy {
             min-width: 0;
-            align-self: center;
-            width: 100%;
-            max-width: 900px;
-            padding: clamp(32px, 5vw, 74px) clamp(30px, 6vw, 94px) clamp(32px, 5vw, 74px) clamp(24px, 4vw, 60px);
-        }
-        .profile-heading {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            overflow: hidden;
-            clip-path: inset(50%);
-            white-space: nowrap;
         }
         .profile-copy p {
             font-family: var(--body-font);
@@ -67,16 +64,13 @@
         .profile-work-link:focus-visible { outline: 2px solid #51453B; outline-offset: 4px; }
         .site-footer { background: #DBCEBE; color: #64564B; padding-block: 16px; }
         @media (max-width: 950px) {
-            .profile { grid-template-columns: minmax(0, 37%) minmax(0, 1fr); }
-            .profile-portrait { width: 82%; margin-right: 10px; }
-            .profile-copy { padding: 35px 32px; }
+            .profile-body { width: 90%; gap: 28px; }
             .profile-copy p { font-size: 15px; }
         }
         @media (max-width: 700px) {
-            .profile { grid-template-columns: 1fr; }
-            .profile-visual { padding: 30px 0 0; background: linear-gradient(to bottom, #B8ABA0 0 74%, #EAE0D3 74% 100%); }
-            .profile-portrait { width: 66%; max-width: 300px; justify-self: center; margin: 0; }
-            .profile-copy { padding: 30px 7% 38px; }
+            .profile-heading { font-size: clamp(32px, 7vw, 42px); }
+            .profile-body { grid-template-columns: 1fr; gap: 26px; width: 86%; padding-block: 30px 38px; }
+            .profile-portrait { max-width: 300px; justify-self: center; }
         }
     </style>
 </head>
@@ -93,18 +87,18 @@
         </nav>
     </header>
     <main class="profile">
-        <div class="profile-visual">
+        <h1 class="profile-heading" id="profile-heading">Benedicta Andoh-Mensah</h1>
+        <div class="profile-body">
         <figure class="profile-portrait">
             <img src="assets/images/profile-alternate.svg" width="1088" height="1456" alt="Portrait of Benedicta Andoh-Mensah" decoding="async">
         </figure>
-        </div>
         <section class="profile-copy" aria-labelledby="profile-heading">
-            <h1 class="profile-heading" id="profile-heading">Profile</h1>
             <p>Benedicta is an RF and Wireless Systems Engineer with experience in system design, integration, and testing. She has worked on projects and conducted research involving advanced antenna technologies, RF and microwave circuit design, and wireless system implementation for current and emerging applications, including cellular communications, Wi-Fi, HF communications, and localization.</p>
             <p>Benedicta started her career in telecommunications, working on large-scale cellular network operations and performance. Her work involved maintaining network nodes, collaborating across engineering teams to troubleshoot system failures, and analyzing performance trends to predict degradation and guide preventive maintenance.</p>
             <p>She learns new tools and systems quickly, communicates clearly across teams, and focuses on building and testing reliable designs. She holds a B.S. in Telecommunication Engineering and an M.S. in Electrical Engineering.</p>
             <p>She is looking for her next role in industry R&amp;D and product development, contributing to physical-layer system design, RF hardware engineering, and system testing. See some of her work <a class="profile-work-link" href="work.html">here</a>.</p>
         </section>
+        </div>
     </main>
     <footer class="site-footer">
         <p>&copy; 2026 Benedicta Andoh-Mensah</p>
