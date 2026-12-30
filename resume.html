@@ -32,10 +32,14 @@
         .resume-section + .resume-section { margin-top: 31px; }
         .section-heading { font-family: var(--heading-font); font-size: 30px; font-weight: 500; color: #51453B; line-height: 1.1; margin-bottom: 19px; padding-bottom: 9px; border-bottom: 1px solid #CDBCA9; }
         .entry + .entry { margin-top: 24px; }
-        .entry h3, .project-entry h3, .publication h3 { font-family: var(--body-font); font-size: 15px; font-weight: 600; line-height: 1.45; margin-bottom: 4px; }
-        .organisation { font-size: 13.5px; line-height: 1.45; color: #64564B; font-weight: 500; }
-        .entry-meta { display: flex; flex-wrap: wrap; gap: 3px 14px; font-size: 12px; color: #64564B; margin: 5px 0 10px; }
-        .entry-meta span + span::before { content: '·'; margin-right: 14px; }
+        .entry h3, .project-entry h3, .publication h3 { font-family: var(--body-font); font-size: 16px; font-weight: 700; line-height: 1.4; margin-bottom: 6px; color: #44362C; }
+        .entry h3 { font-size: 17px; }
+        .project-entry h3 { font-size: 15.5px; }
+        .organisation { font-size: 14px; line-height: 1.45; color: #64564B; font-weight: 500; font-style: italic; }
+        .entry-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: 12.5px; color: #64564B; margin: 7px 0 12px; }
+        .entry-meta span:first-child { font-weight: 700; color: #51453B; background: #DCCDBC; padding: 2px 7px; border-radius: 2px; font-variant-numeric: tabular-nums; }
+        .entry-meta span:nth-child(2) { font-style: italic; }
+        .entry-meta span + span::before { content: '·'; margin-right: 10px; }
         .details { font-size: 13.5px; line-height: 1.62; padding-left: 19px; }
         .details li { padding-left: 2px; margin-bottom: 5px; }
         .details li::marker { color: #8E7055; }
@@ -43,6 +47,7 @@
         .project-entry .details { margin-top: 4px; }
         .publication + .publication { margin-top: 18px; }
         .publication p { font-size: 13px; line-height: 1.55; color: #64564B; }
+        .publication p:first-of-type { font-style: italic; font-weight: 500; }
         .publication a { text-decoration: underline; text-underline-offset: 3px; color: #654E39; overflow-wrap: anywhere; }
         .site-footer { background: #DBCEBE; color: #64564B; padding-block: 16px; }
         @media (min-width: 901px) and (min-height: 920px) { .side-inner { position: sticky; top: 32px; } }
@@ -130,7 +135,7 @@
             <section class="resume-section" aria-labelledby="publications">
                 <h2 class="section-heading" id="publications">Publications</h2>
                 <article class="publication"><h3>A Wideband 140-Element Binary Reconfigurable Intelligent Surface Testbed with Adaptive Beamforming for Sub-6 GHz Wireless Links</h3><p>Submitted to IEEE Access</p></article>
-                <article class="publication"><h3>Design and Circuit Analysis of a Single and Dual Band-Notched UWB Antenna Using Vertical Stubs Embedded in Feedline</h3><p>Heliyon · 12/2021</p><p><a href="https://www.sciencedirect.com/science/article/pii/S2405844021026578" target="_blank" rel="noopener">View publication</a></p></article>
+                <article class="publication"><h3>Design and Circuit Analysis of a Single and Dual Band-Notched UWB Antenna Using Vertical Stubs Embedded in Feedline</h3><p>Heliyon · <strong class="publication-date">12/2021</strong></p><p><a href="https://www.sciencedirect.com/science/article/pii/S2405844021026578" target="_blank" rel="noopener">View publication</a></p></article>
             </section>
         </div>
     </main>
