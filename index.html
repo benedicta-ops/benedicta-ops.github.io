@@ -298,6 +298,10 @@ a {
     .wave-container { max-height: none; min-height: 225px; }
 }
 
+        /* Give the unchanged wave more room on larger screens. */
+    @media (min-width: 1000px) {
+        .home { grid-template-columns: 43% 57%; }
+    }
     </style>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
