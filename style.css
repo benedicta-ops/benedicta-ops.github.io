@@ -4,12 +4,12 @@
 ================================= */
 
 :root {
-    --background: #FAF8F3;
-    --cream: #EFE8DD;
-    --sand: #D6CABC;
-    --taupe: #82776B;
-    --accent: #AC8763;
-    --text: #34332F;
+    --background: #EAE0D3;
+    --cream: #DBCEBE;
+    --sand: #D8C9B8;
+    --taupe: #64564B;
+    --accent: #8E7055;
+    --text: #40362E;
 
     --heading-font: "Cormorant Garamond", Georgia, serif;
     --body-font: "DM Sans", Arial, sans-serif;
@@ -274,4 +274,16 @@ a {
         font-size: 11px;
         padding: 16px;
     }
+}
+
+/* Shared warm palette, with a full-height taupe field for the RF artwork. */
+.site-header { background: #F2EBE1; padding-block: 20px; }
+.site-footer { background: #DBCEBE; color: #64564B; padding-block: 16px; }
+.home { align-items: stretch; }
+.home-content { align-self: center; }
+.wave-container { background: #78695D; align-self: stretch; }
+@media (max-width: 700px) {
+    .home { align-content: stretch; }
+    .home-content { padding-bottom: 45px; }
+    .wave-container { max-height: none; min-height: 225px; }
 }
