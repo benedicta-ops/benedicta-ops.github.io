@@ -11,20 +11,64 @@
     <style>
         body { background: #EAE0D3; }
         .site-header { background: #F2EBE1; border-color: #D8C9B8; padding-block: 20px; }
-        .resume { flex: 1; width: min(100% - 48px, 900px); margin: 0 auto; padding: 32px 0 36px; }
-        .resume-top { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 18px; }
-        .resume h1 { font-family: var(--heading-font); font-size: clamp(36px, 4vw, 50px); font-weight: 500; }
-        .resume-download { display: inline-block; padding: 12px 20px; background: #51453B; color: #FAF4EA; font-size: 14px; font-weight: 500; }
+        .resume { display: grid; grid-template-columns: minmax(270px, 31%) minmax(0, 1fr); flex: 1; width: 100%; }
+        .resume-side { background: #78695D; color: #FFF9F0; padding: 47px clamp(25px, 4vw, 62px) 48px; }
+        .side-inner { max-width: 340px; margin-inline: auto; }
+        .resume-name { font-family: var(--heading-font); font-weight: 500; font-size: clamp(33px, 3.3vw, 46px); line-height: 1.04; letter-spacing: -.6px; margin-bottom: 18px; }
+        .contact-info { font-size: 13px; line-height: 1.65; display: grid; gap: 4px; overflow-wrap: anywhere; color: #FAF3E9; }
+        .contact-info a { text-decoration: underline; text-decoration-color: #CDBDAA; text-underline-offset: 3px; }
+        .side-rule { width: 47px; height: 1px; background: #DCCDBB; margin-block: 28px 23px; }
+        .skills-heading { font-family: var(--heading-font); font-size: 29px; font-weight: 500; line-height: 1.1; margin-bottom: 22px; }
+        .skill-group { margin-bottom: 22px; }
+        .skill-group h3 { font-size: 11px; font-weight: 600; letter-spacing: .8px; text-transform: uppercase; color: #FFF8ED; margin-bottom: 9px; line-height: 1.5; }
+        .skill-list { list-style: none; display: flex; flex-wrap: wrap; gap: 5px; }
+        .skill-list li { border: 1px solid #9E9083; padding: 4px 7px; font-size: 12px; line-height: 1.35; color: #FCF6ED; background: #827367; border-radius: 2px; }
+        .resume-main { padding: 40px clamp(30px, 4.8vw, 82px) 60px; min-width: 0; max-width: 1150px; }
+        .resume-top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; padding-bottom: 25px; }
+        .resume h1 { font-family: var(--heading-font); font-size: clamp(41px, 4.4vw, 60px); font-weight: 500; line-height: 1; letter-spacing: -.7px; }
+        .resume-download { display: inline-flex; align-items: center; gap: 12px; padding: 12px 19px; background: #51453B; color: #FAF4EA; font-size: 13px; font-weight: 500; }
         .resume-download:hover { background: #3C332C; }
-        .resume-download:focus-visible { outline: 2px solid #51453B; outline-offset: 4px; }
-        .resume-preview { display: block; width: 100%; height: max(480px, calc(100vh - 230px)); border: 0; background: #DBCEBE; }
+        .resume a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+        .resume-section + .resume-section { margin-top: 31px; }
+        .section-heading { font-family: var(--heading-font); font-size: 30px; font-weight: 500; color: #51453B; line-height: 1.1; margin-bottom: 19px; padding-bottom: 9px; border-bottom: 1px solid #CDBCA9; }
+        .entry + .entry { margin-top: 24px; }
+        .entry h3, .project-entry h3, .publication h3 { font-family: var(--body-font); font-size: 15px; font-weight: 600; line-height: 1.45; margin-bottom: 4px; }
+        .organisation { font-size: 13.5px; line-height: 1.45; color: #64564B; font-weight: 500; }
+        .entry-meta { display: flex; flex-wrap: wrap; gap: 3px 14px; font-size: 12px; color: #64564B; margin: 5px 0 10px; }
+        .entry-meta span + span::before { content: '·'; margin-right: 14px; }
+        .details { font-size: 13.5px; line-height: 1.62; padding-left: 19px; }
+        .details li { padding-left: 2px; margin-bottom: 5px; }
+        .details li::marker { color: #8E7055; }
+        .project-entry + .project-entry { margin-top: 17px; }
+        .project-entry .details { margin-top: 4px; }
+        .publication + .publication { margin-top: 18px; }
+        .publication p { font-size: 13px; line-height: 1.55; color: #64564B; }
+        .publication a { text-decoration: underline; text-underline-offset: 3px; color: #654E39; overflow-wrap: anywhere; }
         .site-footer { background: #DBCEBE; color: #64564B; padding-block: 16px; }
-        .mobile-open { display: none; }
+        @media (min-width: 901px) and (min-height: 920px) { .side-inner { position: sticky; top: 32px; } }
+        @media (max-width: 900px) {
+            .resume { grid-template-columns: minmax(225px, 32%) minmax(0, 1fr); }
+            .resume-side { padding: 34px 24px; }
+            .resume-main { padding: 34px 28px 42px; }
+        }
         @media (max-width: 700px) {
-            .resume { width: 86%; padding-block: 35px; }
-            .resume-top { flex-wrap: wrap; }
-            .resume-preview { display: none; }
-            .mobile-open { display: inline-block; margin-top: 16px; text-decoration: underline; text-underline-offset: 4px; }
+            .resume { grid-template-columns: 1fr; }
+            .resume-side { padding: 30px 7%; }
+            .side-inner { max-width: none; }
+            .resume-name { font-size: 39px; }
+            .resume-main { padding: 30px 7% 40px; }
+            .skills-heading { margin-bottom: 16px; }
+            .skill-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+            .skill-group { margin-bottom: 0; }
+        }
+        @media print {
+            .site-header, .site-footer, .resume-download { display: none; }
+            .resume { grid-template-columns: 29% 1fr; }
+            .resume-side, .resume-main { padding: 16px; }
+            .resume-side { color: #40362E; background: #fff; }
+            .resume-side * { color: #40362E !important; }
+            .skill-list li { background: transparent; }
+            .entry, .project-entry, .publication { break-inside: avoid; }
         }
     </style>
 </head>
@@ -41,14 +85,54 @@
         </nav>
     </header>
     <main class="resume">
-        <div class="resume-top">
-            <h1>Resume</h1>
-            <a class="resume-download" href="assets/Benedicta-Andoh-Mensah-Resume.pdf" download>Download PDF</a>
+        <aside class="resume-side" aria-label="Contact details and technical skills">
+            <div class="side-inner">
+                <div class="resume-name">Benedicta<br>Andoh-Mensah</div>
+                <div class="contact-info">
+                    <span>Greensboro, NC</span>
+                    <a href="mailto:bandohmensah.official@gmail.com">bandohmensah.official@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/benedictaandohmensahofficial" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+                <div class="side-rule" aria-hidden="true"></div>
+                <h2 class="skills-heading">Technical Skills</h2>
+                <div class="skill-groups">
+                    <section class="skill-group"><h3>Wireless Communications &amp; Signal Processing</h3><ul class="skill-list"><li>OFDM</li><li>Digital Modulation (QPSK, BPSK)</li><li>Adaptive Beamforming</li><li>Channel Modelling</li><li>Link-Budget Analysis</li><li>Propagation Modelling</li><li>5G NR</li></ul></section>
+                    <section class="skill-group"><h3>Lab &amp; Test Equipment</h3><ul class="skill-list"><li>Software-Defined Radios</li><li>Vector Network Analyzer (VNA)</li><li>Spectrum Analyzer</li><li>Function Generator</li><li>Signal Generator</li><li>Oscilloscope</li><li>Multimeter</li></ul></section>
+                    <section class="skill-group"><h3>Programming &amp; Software Tools</h3><ul class="skill-list"><li>Linux</li><li>Python</li><li>MATLAB</li><li>Bash Scripting</li><li>GNU Radio</li><li>Machine Learning</li></ul></section>
+                    <section class="skill-group"><h3>Simulation &amp; Design Tools</h3><ul class="skill-list"><li>ANSYS HFSS</li><li>Keysight ADS</li></ul></section>
+                    <section class="skill-group"><h3>RF &amp; Antenna Design</h3><ul class="skill-list"><li>Antenna Design</li><li>RF Circuit Design</li><li>PCB Design and Layout</li></ul></section>
+                </div>
+            </div>
+        </aside>
+        <div class="resume-main">
+            <div class="resume-top">
+                <h1>Resume</h1>
+                <a class="resume-download" href="assets/Benedicta-Andoh-Mensah-Resume.pdf" download>Download Resume <span aria-hidden="true">↓</span></a>
+            </div>
+            <section class="resume-section" aria-labelledby="experience">
+                <h2 class="section-heading" id="experience">Work Experience</h2>
+                <article class="entry"><h3>Research Assistant (RF and Wireless Systems)</h3><div class="organisation">Wireless Systems and Electromagnetics Research Lab, NCA&amp;T University</div><div class="entry-meta"><span>01/2025 – 12/2026</span><span>North Carolina, United States</span></div><ul class="details"><li>Developed and tested an IEEE 802.11-based OFDM transceiver (64-point FFT, 48 subcarriers) and a Watterson multipath channel model in GNU Radio and Python for an HRL Laboratories project targeting HF communications. Conducted end-to-end system tests for live web streaming, file transfer, and image transmission evaluating SNR,EVM and data rates.</li><li>Developed genetic algorithm and hierarchical codebook models for adaptive beamforming techniques for a Binary Reconfigurable intelligent surface for sub 6-GHz communications.</li><li>Validated beamforming algorithms on an SDR-based wireless testbed, achieving up to 15 dB improvement in received power, a 9.3 dB improvement in link SNR, and a reduction in error vector magnitude (EVM) from 42.8% to 16.8% for a QPSK wireless link.</li><li>Led electronics and network systems lab sessions, guiding analog and digital circuit prototyping and assembly, signal verification, and hardware troubleshooting with oscilloscopes, function generators, signal generators and multimeters.</li></ul></article>
+                <article class="entry"><h3>Engineer, Network Performance &amp; Quality Assurance</h3><div class="organisation">MTN Ghana</div><div class="entry-meta"><span>10/2023 – 12/2024</span><span>Accra, Ghana</span></div><ul class="details"><li>Investigated interference, congestion, and cell-level hardware faults by analyzing radio access network (RAN) performance KPIs, including setup success, drop, handover success, and cell throughput rates, across 4,100+ 4G LTE, UMTS, and GSM sites.</li><li>Evaluated multi-site network performance trends using a Bayesian predictive model to flag degrading cells early and prioritize preventive field maintenance before service impact.</li></ul></article>
+                <article class="entry"><h3>Engineer, IT &amp; Network Operations</h3><div class="organisation">Vodafone Ghana</div><div class="entry-meta"><span>09/2019 – 09/2023</span><span>Accra, Ghana</span></div><ul class="details"><li>Maintained core wireless network infrastructure supporting 7M+ subscribers, performing failure analysis on system-level faults and executing scheduled maintenance windows to ensure continuous service availability.</li><li>Worked with product teams as technical liaison for rollouts, assessing technical feasibility, system-level integration readiness, and pre-deployment test plans to prevent post-launch failures.</li></ul></article>
+            </section>
+            <section class="resume-section" aria-labelledby="projects">
+                <h2 class="section-heading" id="projects">Projects</h2>
+                <article class="project-entry"><h3>Low-Pass Filter Design</h3><ul class="details"><li>Designed a low-pass filter in Keysight ADS with a 0–2 GHz passband, achieving 23.07 dB stopband attenuation for out-of-band rejection.</li></ul></article>
+                <article class="project-entry"><h3>DSP Analysis of a Microwave Device</h3><ul class="details"><li>Characterized the time-domain response of a microwave device by deriving its impulse response from frequency-domain transmission data (S21). Determined a port-to-port transmission delay of approximately 1.06 ns for a short broadband pulse.</li></ul></article>
+                <article class="project-entry"><h3>Planar Antenna Array and Corporate Feed</h3><ul class="details"><li>Designed a linearly polarized 2 x 2 planar antenna array with a corporate feed achieving a simulated broadside gain of 12.59 dB at 3.505 GHz and 2.17% fractional bandwidth.</li><li>Designed a broadband impedance matching network to transform 50 ohm to 300 ohm over 1 to 4 GHz, with simulated in-band reflection coefficient below -20 dB.</li></ul></article>
+                <article class="project-entry"><h3>Single and Dual Band-Notched UWB Antenna</h3><ul class="details"><li>Designed and conducted circuit analysis of a UWB antenna covering 3 to 10.6 GHz, using vertical stubs embedded in the microstrip feedline to reject WiMAX and WLAN bands.</li></ul></article>
+            </section>
+            <section class="resume-section" aria-labelledby="education">
+                <h2 class="section-heading" id="education">Education</h2>
+                <article class="entry"><h3>Electrical Engineering | Master of Science in Electrical Engineering</h3><div class="organisation">North Carolina A&amp;T State University</div><div class="entry-meta"><span>01/2025 – 12/2026</span><span>Greensboro, NC</span></div><ul class="details"><li>GPA 4.0/4.0</li><li>Phi Kappa Phi Honor Society</li></ul></article>
+                <article class="entry"><h3>Telecommunication Engineering | B.Sc. in Telecommunication Engineering</h3><div class="organisation">Kwame Nkrumah University of Science &amp; Technology</div><div class="entry-meta"><span>09/2014 – 05/2018</span><span>Kumasi, Ghana</span></div></article>
+            </section>
+            <section class="resume-section" aria-labelledby="publications">
+                <h2 class="section-heading" id="publications">Publications</h2>
+                <article class="publication"><h3>A Wideband 140-Element Binary Reconfigurable Intelligent Surface Testbed with Adaptive Beamforming for Sub-6 GHz Wireless Links</h3><p>Submitted to IEEE Access</p></article>
+                <article class="publication"><h3>Design and Circuit Analysis of a Single and Dual Band-Notched UWB Antenna Using Vertical Stubs Embedded in Feedline</h3><p>Heliyon · 12/2021</p><p><a href="https://www.sciencedirect.com/science/article/pii/S2405844021026578" target="_blank" rel="noopener">View publication</a></p></article>
+            </section>
         </div>
-        <object class="resume-preview" data="assets/Benedicta-Andoh-Mensah-Resume.pdf#view=FitH" type="application/pdf" aria-label="Benedicta Andoh-Mensah's resume">
-            <p><a href="assets/Benedicta-Andoh-Mensah-Resume.pdf">Open resume (PDF)</a></p>
-        </object>
-        <a class="mobile-open" href="assets/Benedicta-Andoh-Mensah-Resume.pdf" target="_blank" rel="noopener">View resume (PDF)</a>
     </main>
     <footer class="site-footer">
         <p>&copy; 2026 Benedicta Andoh-Mensah</p>
