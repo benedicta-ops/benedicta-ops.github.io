@@ -15,22 +15,23 @@
         .profile {
             flex: 1;
             display: grid;
-            grid-template-columns: minmax(0, 39%) minmax(0, 1fr);
+            grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
             align-items: stretch;
             width: 100%;
             background: #EAE0D3;
         }
         .profile-visual {
-            background: #B8ABA0;
+            background: linear-gradient(to right, #B8ABA0 0 66%, #EAE0D3 66% 100%);
             display: grid;
             place-items: center;
             padding: 40px 0;
             min-height: 0;
         }
         .profile-portrait {
-            width: 68%;
-            max-width: 340px;
-            margin: 0;
+            width: 75%;
+            max-width: 360px;
+            justify-self: end;
+            margin: 0 clamp(16px, 3vw, 48px) 0 0;
         }
         .profile-portrait img {
             display: block;
@@ -42,7 +43,7 @@
             align-self: center;
             width: 100%;
             max-width: 900px;
-            padding: clamp(32px, 5vw, 74px) clamp(30px, 6vw, 94px);
+            padding: clamp(32px, 5vw, 74px) clamp(30px, 6vw, 94px) clamp(32px, 5vw, 74px) clamp(24px, 4vw, 60px);
         }
         .profile-heading {
             position: absolute;
@@ -67,14 +68,14 @@
         .site-footer { background: #DBCEBE; color: #64564B; padding-block: 16px; }
         @media (max-width: 950px) {
             .profile { grid-template-columns: minmax(0, 37%) minmax(0, 1fr); }
-            .profile-portrait { width: 80%; }
+            .profile-portrait { width: 82%; margin-right: 10px; }
             .profile-copy { padding: 35px 32px; }
             .profile-copy p { font-size: 15px; }
         }
         @media (max-width: 700px) {
             .profile { grid-template-columns: 1fr; }
-            .profile-visual { padding: 30px 0; }
-            .profile-portrait { width: 66%; max-width: 300px; }
+            .profile-visual { padding: 30px 0 0; background: linear-gradient(to bottom, #B8ABA0 0 74%, #EAE0D3 74% 100%); }
+            .profile-portrait { width: 66%; max-width: 300px; justify-self: center; margin: 0; }
             .profile-copy { padding: 30px 7% 38px; }
         }
     </style>
