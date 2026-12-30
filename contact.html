@@ -16,6 +16,8 @@
         .intro-inner { max-width: 470px; width: 100%; }
         .contact h1 { font-family: var(--heading-font); font-size: clamp(49px, 6.2vw, 92px); font-weight: 500; line-height: 1.01; letter-spacing: -1.4px; margin-bottom: 29px; }
         .intro-inner p { font-size: clamp(15px, 1.2vw, 17px); line-height: 1.75; color: #FFF9F0; }
+        .contact-photo { width: min(56%, 230px); aspect-ratio: 3 / 4; margin: 28px auto 0; overflow: hidden; }
+        .contact-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; transform: scaleX(-1); }
         .contact-details { display: flex; align-items: center; justify-content: center; background: #EAE0D3; padding: clamp(30px, 5vw, 84px); min-width: 0; }
         .details-inner { width: 100%; max-width: 650px; }
         .contact-label { text-transform: uppercase; letter-spacing: 1.7px; font-size: 11px; font-weight: 600; color: #64564B; margin-bottom: 12px; }
@@ -43,6 +45,7 @@
             .contact { grid-template-columns: 1fr; }
             .contact-intro { padding: 54px 7% 49px; }
             .contact h1 { margin-bottom: 21px; font-size: 61px; }
+            .contact-photo { width: min(66%, 220px); margin-top: 24px; }
             .contact-details { padding: 44px 7% 50px; }
             .email-address { font-size: clamp(25px, 6.3vw, 36px); }
             .contact-secondary { gap: 18px; }
@@ -69,6 +72,9 @@
             <div class="intro-inner">
                 <h1 id="contact-heading">Get in touch.</h1>
                 <p>I'm currently open to opportunities across physical-layer wireless systems, RF hardware, and system testing. Feel free to reach out if you'd like to discuss a role, project, or collaboration.</p>
+                <figure class="contact-photo">
+                    <img src="assets/images/contact-lab.webp" width="1152" height="2048" alt="Benedicta in the lab with RF test equipment in the background" decoding="async">
+                </figure>
             </div>
         </section>
         <section class="contact-details" aria-label="Contact details">
