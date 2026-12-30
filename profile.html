@@ -9,17 +9,86 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
     <style>
-        .profile { flex: 1; display: flex; align-items: center; width: min(88%, 1080px); margin: 0 auto; padding: 48px 0; }
-        .profile-copy { width: 100%; max-width: 760px; margin: 0 auto; }
-        .profile-copy p { font-size: 16px; line-height: 1.8; margin-bottom: 20px; }
+        .profile {
+            flex: 1;
+            display: grid;
+            grid-template-columns: minmax(0, 310px) minmax(0, 1fr);
+            align-content: center;
+            align-items: center;
+            gap: clamp(32px, 5vw, 68px);
+            width: min(88%, 1080px);
+            margin: 0 auto;
+            padding: 48px 0;
+        }
+        .profile-portrait {
+            width: 100%;
+            margin: 0;
+            background: var(--cream);
+            overflow: hidden;
+        }
+        .profile-portrait img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+        .profile-copy { min-width: 0; }
+        .profile-copy p {
+            font-size: 16px;
+            line-height: 1.72;
+            margin-bottom: 18px;
+        }
+        .profile-lead {
+            display: block;
+            font-family: var(--heading-font);
+            font-size: clamp(28px, 2.6vw, 36px);
+            font-weight: 500;
+            line-height: 1.2;
+            margin-bottom: 16px;
+            color: var(--text);
+        }
         .profile-copy p:last-of-type { margin-bottom: 22px; }
-        .profile-heading { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
-        .profile-work-link { display: inline-block; color: var(--text); border-bottom: 1px solid var(--accent); padding: 5px 0; font-size: 15px; font-weight: 500; }
-        .profile-work-link:hover { color: #795d42; }
+        .profile-heading {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip-path: inset(50%);
+            white-space: nowrap;
+            border: 0;
+        }
+        .profile-work-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 17px;
+            border: 1px solid var(--sand);
+            background: var(--cream);
+            color: var(--text);
+            font-size: 14px;
+            font-weight: 500;
+            transition: background-color 0.2s ease, border-color 0.2s ease;
+        }
+        .profile-work-link:hover {
+            background: #E4D9C9;
+            border-color: var(--accent);
+        }
         a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+        @media (max-width: 950px) {
+            .profile { grid-template-columns: minmax(0, 240px) minmax(0, 1fr); gap: 32px; }
+            .profile-copy p { font-size: 15px; }
+        }
         @media (max-width: 700px) {
-            .profile { width: 88%; padding: 32px 0; }
-            .profile-copy p { font-size: 15px; line-height: 1.7; margin-bottom: 18px; }
+            .profile {
+                grid-template-columns: 1fr;
+                width: 88%;
+                padding: 32px 0 40px;
+                gap: 27px;
+            }
+            .profile-portrait { max-width: 260px; margin: 0 auto; }
+            .profile-copy p { font-size: 15px; line-height: 1.7; }
+            .profile-lead { font-size: 30px; }
         }
     </style>
 </head>
@@ -36,9 +105,12 @@
         </nav>
     </header>
     <main class="profile">
+        <figure class="profile-portrait">
+            <img src="assets/images/profile.svg" width="1051" height="1203" alt="Portrait of Benedicta Andoh-Mensah" decoding="async">
+        </figure>
         <section class="profile-copy" aria-labelledby="profile-heading">
             <h1 class="profile-heading" id="profile-heading">Profile</h1>
-            <p>Benedicta is an RF and Wireless Systems Engineer with experience in system design, integration, and testing. She has worked on projects and conducted research involving advanced antenna technologies, RF and microwave circuit design, and wireless system implementation for current and emerging applications, including cellular communications, Wi-Fi, HF communications, and localization.</p>
+            <p><span class="profile-lead">Benedicta is an RF and Wireless Systems Engineer with experience in system design, integration, and testing.</span> She has worked on projects and conducted research involving advanced antenna technologies, RF and microwave circuit design, and wireless system implementation for current and emerging applications, including cellular communications, Wi-Fi, HF communications, and localization.</p>
             <p>Benedicta started her career in telecommunications, working on large-scale cellular network operations and performance. Her work involved maintaining network nodes, troubleshooting system failures, and analyzing performance trends to predict degradation and guide preventive maintenance.</p>
             <p>She is looking for her next role in industry R&amp;D and product development, contributing to physical-layer system design and RF hardware engineering. Explore some of her work below.</p>
             <a class="profile-work-link" href="work.html">Selected Work <span aria-hidden="true">→</span></a>
