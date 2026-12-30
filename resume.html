@@ -12,17 +12,27 @@
         body { background: #EAE0D3; }
         .site-header { background: #F2EBE1; border-color: #D8C9B8; padding-block: 20px; }
         .resume { display: grid; grid-template-columns: minmax(270px, 31%) minmax(0, 1fr); flex: 1; width: 100%; }
-        .resume-side { background: #78695D; color: #FFF9F0; padding: 47px clamp(25px, 4vw, 62px) 48px; }
+        .resume-side { background: #78695D; color: #FFFFFF; padding: 47px clamp(25px, 4vw, 62px) 48px; }
         .side-inner { max-width: 340px; margin-inline: auto; }
         .resume-name { font-family: var(--heading-font); font-weight: 500; font-size: clamp(33px, 3.3vw, 46px); line-height: 1.04; letter-spacing: -.6px; margin-bottom: 18px; }
-        .contact-info { font-size: 13px; line-height: 1.65; display: grid; gap: 4px; overflow-wrap: anywhere; color: #FAF3E9; }
+        .contact-info { font-size: 13px; line-height: 1.65; display: grid; gap: 4px; overflow-wrap: anywhere; color: #FFFFFF; }
         .contact-info a { text-decoration: underline; text-decoration-color: #CDBDAA; text-underline-offset: 3px; }
         .side-rule { width: 47px; height: 1px; background: #DCCDBB; margin-block: 28px 23px; }
         .skills-heading { font-family: var(--heading-font); font-size: 29px; font-weight: 500; line-height: 1.1; margin-bottom: 22px; }
         .skill-group { margin-bottom: 22px; }
-        .skill-group h3 { font-size: 11px; font-weight: 600; letter-spacing: .8px; text-transform: uppercase; color: #FFFCF7; margin-bottom: 9px; line-height: 1.5; }
+        .skill-group h3 { font-size: 11.5px; font-weight: 700; letter-spacing: .7px; text-transform: uppercase; color: #FFFFFF; margin-bottom: 9px; line-height: 1.5; }
         .skill-list { list-style: none; display: flex; flex-wrap: wrap; gap: 5px; }
-        .skill-list li { border: 1px solid #9E9083; padding: 4px 7px; font-size: 12px; line-height: 1.35; color: #FFFCF7; background: #6C5D51; border-radius: 2px; }
+        .skill-list li { border: 1px solid #9E9083; padding: 4px 7px; font-size: 12.5px; line-height: 1.4; color: #FFFFFF; background: #69594D; border-radius: 2px; }
+        .side-education { margin-top: 32px; padding-top: 25px; border-top: 1px solid #AA9B8D; }
+        .side-education .skills-heading { margin-bottom: 19px; }
+        .side-education .entry h3 { color: #FFFFFF; font-size: 14.5px; font-weight: 700; line-height: 1.45; }
+        .side-education .organisation { color: #FFFFFF; font-size: 13px; font-weight: 500; }
+        .side-education .entry-meta { color: #FFF8ED; align-items: flex-start; flex-direction: column; gap: 5px; font-size: 12px; margin-bottom: 8px; }
+        .side-education .entry-meta span:first-child { background: #E1D1BE; color: #30241C; }
+        .side-education .entry-meta span + span::before { content: none; }
+        .side-education .details { color: #FFFFFF; font-size: 13px; }
+        .side-education .details li::marker { color: #F4E5D4; }
+        .side-education .entry + .entry { margin-top: 22px; }
         .resume-main { color: #28211C; padding: 40px clamp(30px, 4.8vw, 82px) 60px; min-width: 0; max-width: 1150px; }
         .resume-top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; padding-bottom: 25px; }
         .resume h1 { font-family: var(--heading-font); font-size: clamp(41px, 4.4vw, 60px); font-weight: 500; line-height: 1; letter-spacing: -.7px; }
@@ -50,7 +60,6 @@
         .publication p:first-of-type { font-style: italic; font-weight: 500; }
         .publication a { text-decoration: underline; text-underline-offset: 3px; color: #654E39; overflow-wrap: anywhere; }
         .site-footer { background: #DBCEBE; color: #64564B; padding-block: 16px; }
-        @media (min-width: 901px) and (min-height: 920px) { .side-inner { position: sticky; top: 32px; } }
         @media (max-width: 900px) {
             .resume { grid-template-columns: minmax(225px, 32%) minmax(0, 1fr); }
             .resume-side { padding: 34px 24px; }
@@ -107,6 +116,11 @@
                     <section class="skill-group"><h3>Simulation &amp; Design Tools</h3><ul class="skill-list"><li>ANSYS HFSS</li><li>Keysight ADS</li></ul></section>
                     <section class="skill-group"><h3>RF &amp; Antenna Design</h3><ul class="skill-list"><li>Antenna Design</li><li>RF Circuit Design</li><li>PCB Design and Layout</li></ul></section>
                 </div>
+                <section class="side-education" aria-labelledby="education">
+                <h2 class="skills-heading" id="education">Education</h2>
+                <article class="entry"><h3>Electrical Engineering | Master of Science in Electrical Engineering</h3><div class="organisation">North Carolina A&amp;T State University</div><div class="entry-meta"><span>01/2025 – 12/2026</span><span>Greensboro, NC</span></div><ul class="details"><li>Phi Kappa Phi Honor Society</li></ul></article>
+                <article class="entry"><h3>Telecommunication Engineering | B.Sc. in Telecommunication Engineering</h3><div class="organisation">Kwame Nkrumah University of Science &amp; Technology</div><div class="entry-meta"><span>09/2014 – 05/2018</span><span>Kumasi, Ghana</span></div></article>
+            </section>
             </div>
         </aside>
         <div class="resume-main">
@@ -127,11 +141,7 @@
                 <article class="project-entry"><h3>Planar Antenna Array and Corporate Feed</h3><ul class="details"><li>Designed a linearly polarized 2 x 2 planar antenna array with a corporate feed achieving a simulated broadside gain of 12.59 dB at 3.505 GHz and 2.17% fractional bandwidth.</li><li>Designed a broadband impedance matching network to transform 50 ohm to 300 ohm over 1 to 4 GHz, with simulated in-band reflection coefficient below -20 dB.</li></ul></article>
                 <article class="project-entry"><h3>Single and Dual Band-Notched UWB Antenna</h3><ul class="details"><li>Designed and conducted circuit analysis of a UWB antenna covering 3 to 10.6 GHz, using vertical stubs embedded in the microstrip feedline to reject WiMAX and WLAN bands.</li></ul></article>
             </section>
-            <section class="resume-section" aria-labelledby="education">
-                <h2 class="section-heading" id="education">Education</h2>
-                <article class="entry"><h3>Electrical Engineering | Master of Science in Electrical Engineering</h3><div class="organisation">North Carolina A&amp;T State University</div><div class="entry-meta"><span>01/2025 – 12/2026</span><span>Greensboro, NC</span></div><ul class="details"><li>Phi Kappa Phi Honor Society</li></ul></article>
-                <article class="entry"><h3>Telecommunication Engineering | B.Sc. in Telecommunication Engineering</h3><div class="organisation">Kwame Nkrumah University of Science &amp; Technology</div><div class="entry-meta"><span>09/2014 – 05/2018</span><span>Kumasi, Ghana</span></div></article>
-            </section>
+            
             <section class="resume-section" aria-labelledby="publications">
                 <h2 class="section-heading" id="publications">Publications</h2>
                 <article class="publication"><h3>A Wideband 140-Element Binary Reconfigurable Intelligent Surface Testbed with Adaptive Beamforming for Sub-6 GHz Wireless Links</h3><p>Submitted to IEEE Access</p></article>
